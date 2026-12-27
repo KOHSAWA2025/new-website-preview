@@ -1,0 +1,89 @@
+meta:
+  title: AI-Driven Drug Discovery & Development || AI創薬・医薬品開発
+  description: Computational drug discovery with virtual cell modeling, protein structure analysis and candidate screening, carried through to experimental validation. || 仮想細胞モデリング、タンパク質構造解析、候補化合物スクリーニングによる計算創薬を、実験による検証までつなげます。
+hero:
+  title: AI-Driven Drug Discovery & Development || AI創薬・医薬品開発
+  lead: From scientific hypothesis to experimental validation, on one engine. || 科学的仮説から実験による検証まで、一つのエンジンで。
+overview:
+  title: Computation that ends in an experiment || 実験で終わる計算
+  text:
+    - We combine computational modeling, virtual cell technology, molecular structure analysis, protein analysis and intelligent prediction, all built on ZOOOO Engine. || 計算モデリング、仮想細胞技術、分子構造解析、タンパク質解析、インテリジェント予測を、ZOOOO Engineの上で組み合わせています。
+    - A prediction is useful when it narrows down what to test next. Our work is organized around that step, from the first question to laboratory validation. || 予測の価値は、次に何を試すべきかを絞り込めることにあります。最初の問いからラボでの検証まで、私たちの仕事はこの一歩を軸に組み立てられています。
+    - Our client Oda Pharmaceutical places food-grade safety at the foundation of its product development. We support its research with computation. || 当社のお客様である織田製薬は、食品グレードの安全性を製品開発の土台に据えています。当社は、その研究を計算技術で支えています。
+  customersTitle: Who we work with || 対象となるお客様
+  customers: ["Global pharmaceutical companies || グローバル製薬企業", "Biotechnology companies || バイオテクノロジー企業", "Academic research institutions || 大学・学術研究機関", "Independent scientific research organizations || 独立系の科学研究機関"]
+challenges:
+  title: The problems we start from || 出発点となる課題
+  items:
+    - { title: "Observations are sparse || 観測は限られている", text: "Molecular signals such as cfRNA are partial and indirect. The state of the cell has to be reconstructed. || cfRNAなどの分子シグナルは部分的で間接的です。細胞の状態は、そこから再構成しなければなりません。" }
+    - { title: "Correlation is not mechanism || 相関は機構ではない", text: "A model that only fits past data gives little guidance when a new intervention is introduced. || 過去のデータに合うだけのモデルは、新しい介入に対して有効な指針になりません。" }
+    - { title: "Predictions stop at the screen || 予測が画面の中で終わる", text: "Without a defined path to the laboratory, a ranked list of candidates stays a list. || ラボへの道筋がなければ、候補の順位表は順位表のままです。" }
+capabilities:
+  title: Core capabilities || 中核機能
+  items:
+    - { title: "Protein Structure Analysis || タンパク質構造解析", text: "Structural features relevant to function and binding || 機能や結合に関わる構造的特徴" }
+    - { title: "Molecular Interaction Modeling || 分子間相互作用モデリング", text: "How compounds and proteins meet and respond || 化合物とタンパク質の結合と応答" }
+    - { title: "Computational Drug Discovery || 計算創薬", text: "Hypothesis, search and prioritization || 仮説立案、探索、優先順位付け" }
+    - { title: "Virtual Cell Modeling || 仮想細胞モデリング", text: "Cells as dynamic systems under constraints || 制約の下で動く動的システムとしての細胞" }
+    - { title: "Molecular Property Prediction || 分子特性予測", text: "Properties that decide whether to proceed || 開発継続の判断に関わる特性" }
+    - { title: "Candidate Compound Screening || 候補化合物スクリーニング", text: "Mechanism-level evaluation of candidates || 作用機構に基づく候補の評価" }
+    - { title: "Protein Stability Analysis || タンパク質安定性解析", text: "Stability under relevant conditions || 想定条件下での安定性" }
+    - { title: "Structure-Based Computational Analysis || 構造に基づく計算解析", text: "Analysis that starts from the 3D structure || 立体構造を起点とする解析" }
+    - { title: "AI-Assisted Scientific Interpretation || AIによる科学的解釈の支援", text: "Results explained, with their limits || 結果を、その限界とともに説明" }
+    - { title: "Computational-to-Experimental Validation Workflows || 計算から実験への検証ワークフロー", text: "Predictions turned into testable protocols || 予測を検証可能なプロトコルへ" }
+workflow:
+  title: Computational workflow || 計算ワークフロー
+  text: Measured results return to the model, so each cycle starts from better information than the last. || 実測結果はモデルに戻ります。サイクルを重ねるたびに、より確かな情報から始められます。
+  steps:
+    - { title: "Define the target || 目標を定める", text: "Disease mechanism, phenotype and requirements become measurable questions. || 疾患の機構、表現型、要件を、測定できる問いに変えます。" }
+    - { title: "Build the model || モデルを構築する", text: "A computational model is constrained by biological data and knowledge. || 生体データと知見を制約として、計算モデルを構築します。" }
+    - { title: "Screen in silico || 計算で選別する", text: "Candidates and conditions are compared and prioritized. || 候補と条件を比較し、優先順位を付けます。" }
+    - { title: "Validate by experiment || 実験で検証する", text: "Selected candidates are tested in relevant biological models. || 選んだ候補を、適切な生物学的モデルで試験します。" }
+    - { title: "Update || 更新する", text: "Predictions are compared with measurements and the model is revised. || 予測と実測を比較し、モデルを改訂します。" }
+applications:
+  title: Virtual cell research || 仮想細胞の研究
+  text: We treat a cell as a dynamic system shaped by regulation, metabolism and conservation laws. || 細胞を、制御、代謝、保存則が形づくる動的システムとして扱います。
+  items:
+    - { title: "Cellular state reconstruction || 細胞状態の再構成", text: "Infer latent state from sparse molecular signals, with continuity across time and conditions. || 疎な分子シグナルから潜在状態を推定し、時間と条件をまたぐ連続性を保ちます。" }
+    - { title: "Dynamic simulation || 動的シミュレーション", text: "Evolve the cell through time and compare trajectories instead of single endpoints. || 細胞を時間発展させ、単一の終点ではなく軌跡を比較します。" }
+    - { title: "Intervention modeling || 介入モデリング", text: "Represent drugs as changes to structure and compare counterfactual responses. || 薬剤を構造への介入として表現し、反実仮想の応答を比較します。" }
+    - { title: "Mechanism extraction || 機構の抽出", text: "Trace which mechanisms drive a transition and which effects depend on one regime. || どの機構が状態遷移を駆動し、どの効果が特定の条件に依存するのかを追跡します。" }
+    - { title: "Early signal detection || 早期シグナル検出", text: "Find subtle drift in state before the phenotype changes. || 表現型が変わる前の、わずかな状態の変化を捉えます。" }
+research:
+  title: Existing research and case studies || これまでの研究と事例
+  study:
+    title: Emergent pancreatic β-cell dynamics from mechanistic virtual cell modeling || 機構的仮想細胞モデリングによる膵β細胞ダイナミクスの創発
+    text:
+      - Our virtual pancreatic β-cell couples metabolic flux, calcium signaling and electrophysiology, ER stress and the unfolded protein response, and gene regulatory feedback in one continuous-time model. No external rule decides the fate of the cell. || 当社の仮想膵β細胞は、代謝フラックス、カルシウムシグナリングと電気生理、小胞体（ER）ストレスとUPR、遺伝子発現フィードバックを、一つの連続時間モデルに結合したものです。細胞の運命を決める外部ルールは設けていません。
+      - Under sustained ER stress, the model moves from a stable metabolic state to apoptosis through UPR signaling and chronic CHOP activation. Across multiple independent simulation runs, this occurred at about 2,320 steps, roughly 40 minutes of simulated time at one second per step. || 持続的なERストレス下で、モデルはUPRシグナルとCHOPの慢性的な活性化を経て、安定した代謝状態からアポトーシスへ移行します。独立した複数回のシミュレーションで、この移行は約2,320ステップ、1ステップ1秒の換算で約40分の時点に現れました。
+    pathwayLabel: Pathway observed in the model || モデルで観察された経路
+    pathway: ["ER stress || ERストレス", UPR, "Chronic CHOP activation || CHOPの慢性活性化", "Apoptosis || アポトーシス"]
+    imageAlt: Snapshot of the virtual pancreatic beta cell simulation at step 672, showing glucose entry, ATP, calcium, insulin granules and mitochondria || 仮想膵β細胞シミュレーションのステップ672のスナップショット。グルコース流入、ATP、カルシウム、インスリン顆粒、ミトコンドリアを表示
+    caption: Simulation snapshot at step 672. Each dot is a modeled entity such as ATP, Ca²⁺, an insulin granule or a mitochondrion. || ステップ672のスナップショット。各点はATP、Ca²⁺、インスリン顆粒、ミトコンドリアなどのモデル要素です。
+    note: These are simulation results from our own model, not clinical data, and do not concern any food or product. || 当社モデルによるシミュレーション結果です。臨床データではなく、特定の食品や製品に関するものでもありません。
+  # Our client. Do not link any food to a disease here (Health Promotion Act, PMD Act). Have changes confirmed by the client.
+  case:
+    title: "Client introduction: Oda Pharmaceutical || お客様のご紹介：織田製薬"
+    text:
+      - Oda Pharmaceutical is a research-driven client of Os' Lab and has introduced our virtual cell system into its research and development. Its team uses computational models to study biological mechanisms and to decide what to examine next. || 織田製薬は、研究開発に力を注ぐ当社のお客様です。その研究開発に当社の仮想細胞システムを導入し、計算モデルを、生物学的な機構の研究と、次に調べるべきことの見極めに活用しています。
+      - In food product development, feedback from users was organized stage by stage into a clear decision process, so that refinements can be based on data and repeated. || 食品の開発では、利用者からのフィードバックを段階ごとに整理し、データに基づく改良を繰り返せる意思決定のプロセスを整えました。
+    safety:
+      title: Food-grade safety as the foundation || 食品グレードの安全性を、開発の土台に
+      text: Oda Pharmaceutical treats food-grade safety as a starting point, considered from the first stage of design. It reflects a commitment to developing products responsibly. || 織田製薬は、食品グレードの安全性を開発の出発点とし、設計の最初の段階から考慮しています。責任ある製品開発への姿勢の表れです。
+      note: This describes a development principle, not a safety evaluation of any individual product. || 開発の原則を述べたものであり、個別の製品の安全性を評価したものではありません。
+    stagesTitle: Research, development and products || 研究、開発、製品の区分
+    stages:
+      - { title: "Research objectives || 研究の目的", text: "Basic and computational research in areas related to chronic diseases and cancer, to understand biological mechanisms. It does not show an effect of any food. || 慢性疾患やがんに関連する領域の基礎研究と計算研究です。生物学的な機構の理解を目的とし、食品の効果を示すものではありません。" }
+      - { title: "Products under development || 開発中の製品", text: "Development follows the principle of food-grade safety. These products are still in development, and no effect on any disease has been established. || 食品グレードの安全性を原則として開発を進めています。いずれも開発段階にあり、疾病に対する効果は確認されていません。" }
+      - { title: "Commercially available products || 販売中の製品", text: "This website does not present or sell any product of Oda Pharmaceutical. || 本サイトでは、織田製薬の製品の紹介や販売は行っていません。" }
+    note: Oda Pharmaceutical is a client of Os' Lab Co., Ltd. If you have a health concern, please consult a medical institution. || 織田製薬は、オーズラボ株式会社のお客様（取引先）です。健康に不安のある方は、医療機関にご相談ください。
+collaboration:
+  title: Ways to work together || 協業のかたち
+  items:
+    - { title: "Research collaboration || 共同研究", text: "A shared scientific question, with roles, data use and publication agreed in advance. || 共通の科学的課題に取り組みます。役割分担、データの利用、成果の公表は事前に取り決めます。" }
+    - { title: "Computational services || 計算解析サービス", text: "Modeling, structural analysis or screening for a defined program. || 対象となるプログラムに対し、モデリング、構造解析、スクリーニングを行います。" }
+    - { title: "Validation through Cloud Lab || Cloud Labでの検証", text: "Carry computational findings into real experiments, subject to feasibility review. || 計算で得た知見を、実施可能性の審査を経て、実際の実験へ進めます。" }
+cta:
+  title: Tell us about your program || 研究プログラムについてお聞かせください
+  text: Please do not include confidential structures or data in a first message. || 最初のご連絡には、機密性のある構造やデータを記載しないでください。
+  link: Start a research inquiry || 研究に関するお問い合わせ

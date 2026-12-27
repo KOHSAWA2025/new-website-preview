@@ -1,0 +1,11 @@
+# The only place where membership prices and the exchange rate are set.
+# Every page, form and email reads from here. First-year totals and JPY amounts are calculated.
+# Amounts below exclude consumption tax. The website shows the tax-inclusive price first, as Japanese law requires.
+consumptionTaxPercent: 10
+usdToJpy: 165
+applicationFeeUsd: 500
+tiers:
+  - { id: private-member, annualUsd: 15000, initiationUsd: 1000 }
+  - { id: private-advanced, annualUsd: 30000, initiationUsd: 2000 }
+  - { id: private-elite, annualUsd: 60000, initiationUsd: 5000 }
+  - { id: private-sovereign, annualUsd: 120000, initiationUsd: 20000 }

@@ -1,0 +1,87 @@
+# Must be reviewed by a lawyer before the site is published.
+updated: 27 December 2026 || 2026年12月27日
+updatedLabel: Last updated || 最終更新日
+privacy:
+  meta: { title: "Privacy policy || プライバシーポリシー", description: "How Os' LAB handles personal information received through this website. || 本サイトで取得する個人情報の取り扱いについて。" }
+  title: Privacy policy || プライバシーポリシー
+  lead: This policy covers personal information received through this website. Os' Note has its own policy. || 本サイトを通じて取得する個人情報の取り扱いを定めます。Os' Noteには、専用のプライバシーポリシーがあります。
+  sections:
+    - title: Who is responsible || 事業者
+      text: ["Os' Lab Co., Ltd., Twin Towers South 17F, 1-13-1 Umeda, Kita-ku, Osaka, Japan. Contact oslab-notify@oslab.co.jp. || オーズラボ株式会社（大阪市北区梅田1－13－1 ツインタワーズ・サウス17階）。連絡先は oslab-notify@oslab.co.jp です。"]
+    - title: What we collect || 取得する情報
+      text:
+        - The details you enter in a form, such as your name, organization, email address, message and any attached protocol file. || フォームに入力された情報（お名前、組織名、メールアドレス、内容、添付されたプロトコルファイルなど）。
+        - The time, language and page of the submission, and a reference number. || 送信の日時、言語、ページ、および受付番号。
+        - Our server briefly uses your network address to limit repeated submissions. It is not added to your inquiry. || 連続送信を防ぐため、サーバーがIPアドレスを一時的に使用します。お問い合わせ内容には記録しません。
+    - title: Why we use it || 利用目的
+      text: ["To answer you, to review requests and applications, to prepare quotations and agreements, and to keep a record of our correspondence. We do not use it for advertising. || ご回答、ご依頼やお申し込みの審査、お見積もりや契約の準備、ご連絡の記録のために使用します。広告には使用しません。"]
+    - title: Health information || 健康情報
+      text: ["Please do not send medical records or test results through this website. The membership form asks only for your objectives and whether records exist. Detailed health data is collected later, through a protected process and with your separate written consent. || 本サイトから医療記録や検査結果を送信しないでください。メンバーシップのフォームでお伺いするのは、目的と記録の有無のみです。詳しい健康データは、別途書面で同意をいただいたうえで、保護された方法により取得します。"]
+    - title: Service providers || 業務の委託
+      text: ["This website is hosted by Vercel, and messages are delivered by an email service. They process data on our behalf and may do so outside Japan. We do not sell personal information or give it to other parties without your consent, except where the law requires it. || 本サイトはVercelでホスティングし、メッセージはメール配信サービスを通じて送信します。これらの事業者は当社の委託を受けて情報を取り扱い、処理は日本国外で行われることがあります。法令に基づく場合を除き、ご本人の同意なく個人情報を第三者に提供することはなく、販売することもありません。"]
+    - title: Cookies and access logs || Cookieとアクセスログ
+      text: ["One cookie remembers your language. We use no advertising or tracking cookies. The hosting provider may keep ordinary access logs. || 表示言語を記憶するCookieを1つ使用します。広告や追跡のためのCookieは使用しません。ホスティング事業者が通常のアクセスログを保存することがあります。"]
+    - title: Protection and retention || 安全管理と保存期間
+      text: ["Forms are sent over an encrypted connection. Access is limited to the people who need the information. We keep it for as long as the purpose or the law requires, and then delete it. || フォームの内容は暗号化された通信で送信されます。情報を閲覧できるのは、業務上必要な担当者に限ります。利用目的または法令上必要な期間保存し、その後削除します。"]
+    - title: Your rights || ご本人の権利
+      text: ["You may ask us to disclose, correct, stop using or delete your personal information. Write to oslab-notify@oslab.co.jp, and we will confirm your identity and reply. || ご自身の個人情報について、開示、訂正、利用停止、削除を請求できます。oslab-notify@oslab.co.jp までご連絡ください。ご本人であることを確認のうえ、対応します。"]
+legal:
+  meta: { title: "Legal notices || 法的表示・注意事項", description: "Legal notices for the Os' LAB website and its services. || オーズラボのウェブサイトとサービスに関する法的表示・注意事項です。" }
+  title: Legal notices || 法的表示・注意事項
+  lead: What this website offers, and the limits of what it says. || 本サイトが提供するものと、その範囲について。
+  sections:
+    - title: Website content || 本サイトの内容
+      text:
+        - Descriptions of services on this website are not binding offers. Scope, price and schedule are agreed individually in writing. || 本サイトのサービスに関する記載は、契約の申し込みを意味するものではありません。範囲、価格、日程は、個別に書面で取り決めます。
+        - Features marked “In preparation” are not available yet. || 「準備中」と記載した機能は、まだご利用いただけません。
+    - title: Research information || 研究情報
+      text: ["Descriptions of research and of our clients' development work are not claims that any food prevents, treats or improves a disease. || 研究やお客様の開発活動に関する記載は、いかなる食品についても、疾病の予防、治療、改善の効果をうたうものではありません。", "Simulation results are results of computational models. They are not clinical evidence and do not show the safety or efficacy of any product. || シミュレーション結果は、計算モデルによるものです。臨床的な証拠ではなく、いかなる製品の安全性や有効性も示すものではありません。"]
+    - title: Precision Health || プレシジョンヘルス
+      text:
+        - The service supports personal understanding and health management. It is not a medical diagnosis, treatment, prescription or substitute for professional medical care. Regulated medical activities are provided by qualified professionals and institutions in accordance with Japanese law. || 本サービスは、ご自身の理解と健康管理を支援するものです。医学的診断、治療、処方、または専門的な医療の代わりとなるものではありません。規制対象となる医療行為は、日本の法令に従い、資格を有する専門家と医療機関が行います。
+        - No payment is taken on this website. Fees, payment, service timing and cancellation are described in the disclosure below. || 本サイトではお支払いを受け付けていません。料金、お支払い、役務の提供時期、解約については、下記の表記をご覧ください。
+      links:
+        - { href: ~/commercial-transactions, label: "Disclosure under the Act on Specified Commercial Transactions || 特定商取引法に基づく表記" }
+    - title: Instrument Atlas demonstration || Instrument Atlasのデモ
+      text: ["The public demonstration shows representative equipment and scripted events. It is not live data and not a list of Os' LAB equipment. || 公開デモは、代表的な機器と、あらかじめ用意したイベントを表示するものです。リアルタイムのデータではなく、オーズラボの保有機器の一覧でもありません。"]
+      links:
+        - { href: /atlas/LICENSE.txt, label: "Autonomous Lab Instruments (MIT License) || Autonomous Lab Instruments（MITライセンス）" }
+        - { href: /atlas/THIRD_PARTY.md, label: "three.js (MIT License) || three.js（MITライセンス）" }
+    - title: Trademarks || 商標
+      text: ["iPhone, Face ID, Touch ID and Secure Enclave are trademarks of Apple Inc. || iPhone、Face ID、Touch ID、Secure Enclaveは、Apple Inc.の商標です。"]
+    - title: Company || 会社
+      text: ["Os' Lab Co., Ltd., Twin Towers South 17F, 1-13-1 Umeda, Kita-ku, Osaka, Japan. Phone 06-7777-3966. Email oslab-notify@oslab.co.jp. || オーズラボ株式会社。大阪市北区梅田1－13－1 ツインタワーズ・サウス17階。電話 06-7777-3966。メール oslab-notify@oslab.co.jp。"]
+commerce:
+  meta: { title: "Act on Specified Commercial Transactions || 特定商取引法に基づく表記", description: "Seller, prices, payment, service timing and cancellation for Private Membership applications. || プライベートメンバーシップのお申し込みに関する事業者情報、価格、お支払い、提供時期、解約について。" }
+  title: Disclosure under the Act on Specified Commercial Transactions || 特定商取引法に基づく表記
+  lead: This disclosure covers applications for Private Membership. ZOOOO Cloud Lab services are quoted individually. || プライベートメンバーシップのお申し込みに関する表記です。ZOOOO Cloud Labのサービスは、個別にお見積もりします。
+  sections:
+    - title: Service provider || 役務提供事業者
+      text: ["Os' Lab Co., Ltd. || オーズラボ株式会社"]
+    - title: Person responsible || 責任者
+      text: ["Kenji OHSAWA, President & CEO || 取締役社長　大澤顕治"]
+    - title: Address || 所在地
+      text: ["Twin Towers South 17F, 1-13-1 Umeda, Kita-ku, Osaka, Japan || 大阪市北区梅田1－13－1 ツインタワーズ・サウス17階"]
+    - title: Contact || 連絡先
+      text: ["Phone 06-7777-3966. Email oslab-notify@oslab.co.jp. || 電話 06-7777-3966　メール oslab-notify@oslab.co.jp"]
+    # {prices} is replaced with the amounts calculated from pricing.yaml
+    - title: Prices || 役務の対価
+      text: ["{prices}"]
+    - title: Other costs || 対価以外の費用
+      text: ["You bear your own internet and communication costs. Any charge that depends on the payment method is stated in the payment instructions. Any other cost is stated in writing before you sign the membership agreement. || インターネット接続などの通信費は、お客様のご負担となります。お支払い方法に応じた手数料がかかる場合は、お支払い方法のご案内に記載します。その他の費用がある場合は、会員契約の締結前に書面でお知らせします。"]
+    - title: Payment method and timing || お支払いの方法と時期
+      text:
+        - "Application fee: by the method and date stated in our email reply to your application. || 申込審査料：お申し込みへの返信メールに記載する方法と期日によります。"
+        - "Initiation fee and annual membership fee: after approval, by the method and date stated in the membership agreement. || 入会金・年会費：承認後、会員契約書に記載する方法と期日によります。"
+    - title: When the service is provided || 役務の提供時期
+      text:
+        - "Application review: after we receive your complete application and the application fee. || 審査：お申し込み書類と申込審査料を受領した後に行います。"
+        - "Membership services: from the date stated in the membership agreement. Registration is expected 16–22 weeks after a complete application. This is an estimate. || 会員サービス：会員契約書に記載する日から提供します。会員登録までの期間は、お申し込み書類がすべてそろってから16～22週間が目安です。"
+    - title: Withdrawal and refunds || お申し込みの撤回・解約と返金
+      text:
+        - "You can withdraw your application by email before the review begins. The application fee is non-refundable once the application has been submitted and the review has commenced. || 審査の開始前は、メールでお申し込みを取り消せます。お申し込みの提出後、審査を開始した時点から、申込審査料は返金いたしません。"
+        - "The conditions for ending a membership and for refunds after that are stated in the membership agreement, which you receive before you sign it. || 入会後の解約と返金の条件は会員契約書に定め、締結前にご確認いただきます。"
+    - title: Membership period || 契約期間
+      text: ["Fees are charged per year. The period, renewal and total amount payable are stated in the membership agreement before you sign it. || 会費は年単位です。契約期間、更新の条件、お支払い総額は会員契約書に記載し、締結前にご確認いただきます。"]
+    - title: Conditions of application || お申し込みの条件
+      text: ["Every application is reviewed. We may decline or defer an application, or propose a different tier. || すべてのお申し込みに審査があります。お断り、保留、または別の会員種別をご提案する場合があります。"]

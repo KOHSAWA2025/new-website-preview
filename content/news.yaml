@@ -1,0 +1,7 @@
+# Company news, newest first. The home page shows this section only when there is at least one entry.
+# Example:
+# items:
+#   - date: 2027-01-15
+#     title: English title || 日本語の見出し
+#     link: https://example.com   (optional)
+items: []

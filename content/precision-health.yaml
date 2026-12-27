@@ -1,0 +1,163 @@
+meta:
+  title: Precision Health & Longevity || プレシジョンヘルス・ロンジェビティ
+  description: A selective, long-term service that brings a member's biological data together in a personal model. By application and review. || 会員の生体データを個人モデルに統合し、長期的に見守る審査制のサービスです。
+hero:
+  title: Precision Health & Longevity || プレシジョンヘルス・ロンジェビティ
+  lead: Personal biological intelligence and longevity management, for a selected membership. || 審査を経た会員のための、個人の生体インテリジェンスと長期的な健康管理。
+  primary: Membership || メンバーシップ
+  secondary: How it works || ご利用の流れ
+overview:
+  title: One person, studied over time || 一人の身体を、時間をかけて理解する
+  text:
+    - An annual examination shows a moment. ZOOOO Engine brings many kinds of measurement together and follows how they change, so that members can better understand their biological state. || 年に一度の健康診断が示すのは、ある一時点の姿です。ZOOOO Engineは多様な測定値を統合し、その変化を追うことで、会員がご自身の生体の状態をより深く理解できるよう支援します。
+    - The service helps members notice potential health-related signals and track long-term change. It can be coordinated with qualified medical institutions and healthcare professionals. || 健康に関わる可能性のあるシグナルに気づき、長期的な変化を追えるよう支援します。必要に応じて、資格を有する医療機関や医療従事者と連携できます。
+  dataTitle: Data that ZOOOO Engine integrates || ZOOOO Engineが統合するデータ
+  data: ["Medical Examination Data || 健康診断データ", "Blood and Urine Test Results || 血液・尿検査の結果", "Biological Markers || バイオマーカー", "Genomic Data || ゲノムデータ", "Epigenetic Data || エピジェネティックデータ", "Metabolomic Data || メタボロームデータ", "Proteomic Data || プロテオームデータ", "Gut Microbiome Data || 腸内細菌叢データ", "Longitudinal Health Information || 縦断的な健康情報"]
+philosophy:
+  title: A selective membership || 審査制のメンバーシップ
+  text: This is an individual service that depends on people, laboratories and time. We accept members only when we believe the service suits them and we have the capacity to serve them well. Submitting an application does not guarantee acceptance. || 人、検査機関、時間を要する、一人ひとりのためのサービスです。サービスが適しており、十分な体制でお迎えできると判断した場合にのみ、ご入会いただきます。お申し込みは、ご入会をお約束するものではありません。
+  rightsTitle: After reviewing an application, Os' LAB may || お申し込みの審査後、オーズラボは次の対応をとることがあります
+  rights: ["Approve or reject it || 承認または不承認", "Request additional information || 追加情報の依頼", "Recommend a different membership tier || 別の会員種別のご提案", "Offer a lower tier than requested || ご希望より下位の種別のご案内", "Defer it temporarily || 一時的な保留", "Decline it because of suitability or capacity || 適合性または受け入れ体制による辞退"]
+sop:
+  title: Ten stages of membership || メンバーシップの10段階
+  text: From the first application to continuous management. || 最初のお申し込みから、継続的な管理まで。
+  phases:
+    - title: Join || 入会
+      stages:
+        - title: Online Application || オンライン申し込み
+          summary: You apply, and we check that the application is complete. || お申し込みいただき、当社が内容の充足を確認します。
+          groups:
+            - { title: "You || お客様", items: ["Submit personal information || 個人情報の提出", "Provide available health data and examination records through an appropriate secure process || 既存の健康データと健診記録を、適切に保護された方法で提供", "Select a preferred membership tier || 希望する会員種別の選択", "Pay the application fee, following the instructions in our reply || 当社からの返信に沿って、申込審査料をお支払い"] }
+            - { title: "Os' LAB || オーズラボ", items: ["Preliminary application check || お申し込みの予備確認", "Document completeness check || 書類の充足確認"] }
+          note: The form on this website asks for no medical records and takes no payment. We send payment instructions by email after we receive your application. || 本サイトのフォームでは、医療記録の提出もお支払いも求めません。お支払い方法は、お申し込みを受け取ったのちにメールでご案内します。
+        - title: Membership Approval || 入会審査
+          summary: We evaluate your health management requirements and the tier that fits them. || 健康管理のご要望と、それに適した会員種別を検討します。
+          groups:
+            - { title: "Review || 審査", items: ["Review of the application || お申し込み内容の審査", "Evaluation of health management requirements || 健康管理に関するご要望の評価", "Determination of the appropriate tier || 適切な会員種別の判断"] }
+            - { title: "Possible outcomes || 審査後の対応", items: ["Formal membership invitation || 正式なご招待", "Request for additional information || 追加情報のお願い", "Recommendation of a different tier || 別の会員種別のご提案", "Deferral or rejection || 保留または不承認"] }
+          note: On approval, the service scope and initial testing plan are confirmed, and the membership agreement and data authorization documents are signed. || 承認後、サービス範囲と初回の検査計画を確認し、会員契約書とデータ利用同意書を締結します。
+        - title: Membership Onboarding || 入会手続き
+          summary: Your account, data profile and coordinator are set up. || アカウント、データプロファイル、担当コーディネーターを整えます。
+          groups:
+            - { title: "You || お客様", items: ["Pay the initiation fee || 入会金のお支払い", "Pay the annual membership fee || 年会費のお支払い", "Provide relevant historical health information || 過去の健康情報の提供", "Confirm initial testing requirements || 初回検査の内容の確認"] }
+            - { title: "You receive || お客様にご提供するもの", items: ["A personal membership account || 会員アカウント", "Access to your authorized ZOOOO account || 許可されたZOOOOアカウントの利用権", "A personal biological data profile || 個人の生体データプロファイル", "An assigned health management coordinator || 担当の健康管理コーディネーター", "An initial service plan || 初回のサービス計画"] }
+    - title: Understand || 理解
+      stages:
+        - title: Initial Biological Assessment || 初期アセスメント
+          summary: We learn what is already known, and plan what to measure. || すでに分かっていることを整理し、何を測るかを計画します。
+          groups:
+            - { title: "The team || 担当チームが行うこと", items: ["Collects relevant health information || 関連する健康情報の収集", "Organizes medical history and lifestyle information || 病歴と生活習慣の情報整理", "Evaluates the completeness of existing data || 既存データの充足度の評価", "Develops a personalized sample collection plan || 個別の検体採取計画の作成", "Determines third-party laboratory testing requirements || 外部検査機関での検査内容の決定", "Confirms testing schedules and collection arrangements || 検査日程と採取方法の確認"] }
+        - title: Biological Sample Collection || 検体の採取
+          summary: Samples are collected at an appropriate physical location, according to your plan. || 計画に沿って、適切な施設で検体を採取します。
+          groups:
+            - { title: "Samples || 検体", items: ["Blood || 血液", "Urine || 尿", "Saliva || 唾液", "Stool, where applicable || 便（該当する場合）"] }
+            - { title: "Handling || 取り扱い", items: ["Sample Quality Inspection || 検体品質の確認", "Sample Identification || 検体の識別", "Data Registration || データの登録", "Sample Storage and Transportation || 検体の保管と輸送", "Transfer to Partner Laboratories || 提携検査機関への受け渡し"] }
+        - title: Laboratory Analysis || 検査機関での分析
+          summary: Testing follows your membership tier and the approved plan. || 会員種別と承認済みの計画に沿って検査を行います。
+          groups:
+            - { title: "Testing || 検査", items: ["Basic Biochemical Testing || 基本的な生化学検査", "Genomic Testing || ゲノム検査", "Epigenetic Testing || エピジェネティック検査", "Metabolomic Testing || メタボローム検査", "Proteomic Testing || プロテオーム検査", "Microbiome Testing || 腸内細菌叢検査"] }
+            - { title: "Control || 管理", items: ["Laboratory Quality Control || 検査の品質管理", "Results Transfer || 結果の受け渡し", "Data Completeness Inspection || データの充足確認"] }
+          note: Turnaround times vary with the testing provider and the analysis. || 所要期間は、検査機関と分析内容によって異なります。
+        - title: ZOOOO Data Integration || ZOOOOによるデータ統合
+          summary: Results and history become one consistent data set. || 検査結果とこれまでの記録を、一貫したデータにまとめます。
+          groups:
+            - { title: "ZOOOO Engine performs || ZOOOO Engineが行うこと", items: ["Laboratory Result Import || 検査結果の取り込み", "Historical Health Data Integration || 過去の健康データの統合", "Data Format Standardization || データ形式の標準化", "Data Quality Assessment || データ品質の評価", "Personal Multi-Omics Data Structuring || 個人マルチオミクスデータの構造化", "Cross-Dimensional Data Association || 異なる次元のデータの関連付け", "Unified Personal Biological Data Representation || 個人の生体データの統一表現"] }
+        - title: Personal Model Initialization || 個人モデルの初期化
+          summary: Your own baseline becomes the reference. || ご自身のベースラインが、比較の基準になります。
+          groups:
+            - { title: "The system || システムが行うこと", items: ["Initializes the personal biological model || 個人の生体モデルの初期化", "Establishes the individual baseline || 個人のベースラインの確立", "Models relationships between core indicators || 主要指標間の関係のモデル化", "Analyzes change across time points || 時点間の変化の分析", "Identifies abnormal trends and potential risk signals || 通常と異なる傾向や、リスクの可能性を示すシグナルの抽出", "Establishes a longitudinal tracking framework || 縦断的な追跡の枠組みの確立", "Generates an initial personal biological state model || 初期の個人生体状態モデルの生成"] }
+    - title: Continue || 継続
+      stages:
+        - title: Biological Intelligence Report || 生体インテリジェンスレポート
+          summary: Findings are reviewed and explained, with a first assessment meeting where applicable. || 結果を確認してご説明します。該当する場合は、最初の評価面談を設けます。
+          groups:
+            - { title: "Deliverables may include || 提供内容の例", items: ["Personal Biological Baseline Report || 個人ベースラインレポート", "Multi-Omics Integration Report || マルチオミクス統合レポート", "Health Trend Analysis || 健康傾向の分析", "Potential Risk Signals || リスクの可能性を示すシグナル", "Personalized Health Optimization Recommendations || 個別の健康維持に関するご提案", "Quality-Reviewed Personal Biological Management Profile || 品質確認済みの個人生体管理プロファイル"] }
+        - title: Continuous Longevity Management || 継続的なロンジェビティ管理
+          summary: The model is updated as you change. || 身体の変化に合わせて、モデルを更新し続けます。
+          groups:
+            - { title: "Throughout the membership || 会員期間を通じて", items: ["New testing data is continuously integrated || 新しい検査データの継続的な統合", "Personal models are periodically updated || 個人モデルの定期的な更新", "Core biomarkers are tracked || 主要バイオマーカーの追跡", "Longitudinal changes are monitored || 縦断的な変化の確認", "Recommendations are updated || ご提案内容の更新", "Quarterly or monthly reports by tier || 会員種別に応じた四半期または月次のレポート", "Additional testing where appropriate || 必要に応じた追加検査", "Regular health assessment meetings || 定期的な健康評価面談", "Long-term plans adjusted to actual requirements || 実際の必要に応じた長期計画の調整"] }
+timeline:
+  title: Application timeline || お申し込みからの期間
+  value: 16–22 weeks || 16～22週間
+  approx: approximately 4–5.5 months || 約4～5.5か月
+  text: From complete application submission to membership registration and account establishment. || お申し込み書類がすべてそろってから、会員登録とアカウント開設までの期間です。
+  note: This is an estimate, not a guaranteed completion date. It depends on application review, data completeness, testing arrangements and the availability of service resources. || これは目安であり、完了日を保証するものではありません。審査、データの充足状況、検査の手配、サービス体制の空き状況によって変わります。
+boundaries:
+  title: What this service is, and what it is not || このサービスの範囲
+  providesTitle: ZOOOO provides || ZOOOOが提供するもの
+  provides: ["Biological Data Integration || 生体データの統合", "Personal Biological Modeling || 個人の生体モデリング", "Longitudinal Health Tracking || 縦断的な健康の追跡", "Biological Risk Intelligence || 生体リスクに関する情報の提供", "Personalized Health Optimization Support || 個別の健康維持の支援", "Predictive Analytics || 予測分析"]
+  notTitle: ZOOOO does not provide || ZOOOOが提供しないもの
+  not: ["Medical diagnosis || 医学的診断", "Medical treatment || 治療", "Prescriptions || 処方", "A substitute for professional medical care || 専門的な医療の代わりとなるもの"]
+  text:
+    - ZOOOO's analytical outputs support personal understanding and health management. They do not independently constitute a medical diagnosis, treatment, prescription or substitute for professional medical care. || ZOOOOの分析結果は、ご自身の理解と健康管理を支援するためのものです。それ自体が医学的診断、治療、処方、または専門的な医療の代わりとなるものではありません。
+    - Medical diagnosis, treatment, prescriptions and other regulated medical activities are provided by appropriately qualified healthcare professionals and medical institutions in accordance with Japanese law. || 診断、治療、処方その他の規制対象となる医療行為は、日本の法令に従い、適切な資格を有する医療従事者および医療機関が行います。
+    - Third-party laboratory testing and medical examinations are performed according to the actual arrangements with qualified providers. We do not claim to prevent disease, reverse aging, or guarantee longevity or any medical outcome. || 外部機関による検査や健康診断は、資格を有する提供機関との実際の取り決めに従って実施します。当社は、疾病の予防、老化の逆転、長寿、特定の医学的結果を保証するものではありません。
+  care: If you feel unwell or have a health concern, please consult a medical institution. || 体調に不安がある場合や、気になる症状がある場合は、医療機関を受診してください。
+privacy:
+  title: Personal data, handled with particular care || 個人データの、特に慎重な取り扱い
+  text: Biological data describes a person more closely than almost anything else. We handle it separately and with particular care. || 生体データは、その人自身を何よりも詳しく表します。ほかの情報と区別し、特に慎重に取り扱います。
+  items:
+    - { title: "Ask for little || 求める情報を最小限に", text: "The application form does not request medical records or test results. || 申し込みフォームでは、医療記録や検査結果を求めません。" }
+    - { title: "Agree before use || 利用の前に同意を", text: "Health data is collected only under a signed data authorization. || 健康データは、データ利用同意書の締結後にのみ収集します。" }
+    - { title: "Keep people separate || 個人ごとに分離", text: "The member systems are designed to hold each person's data and model separately. || 会員向けシステムは、データとモデルを個人ごとに分離する設計です。" }
+cta:
+  title: Private membership || プライベートメンバーシップ
+  text: Compare the four tiers and read the application policy before you apply. || 四つの会員種別と申込条件をご確認のうえ、お申し込みください。
+  link: View membership || メンバーシップを見る
+membership:
+  meta:
+    title: Private Membership || プライベートメンバーシップ
+    description: Four membership tiers of the Os' LAB Precision Health service, with fees, included services and the application policy. || オーズラボ プレシジョンヘルスの四つの会員種別。料金、サービス内容、申込条件をご案内します。
+  hero:
+    title: Private Membership || プライベートメンバーシップ
+    lead: Four levels of depth, one person at the center. || 四つの深さで、一人を見つめる。
+    primary: Apply for membership || 入会を申し込む
+    secondary: Application policy || 申込条件
+  tiersTitle: Membership tiers || 会員種別
+  tiersText: Each tier includes everything in the tier before it. We may recommend a different tier after review. || 上位の種別には、下位の種別のサービスがすべて含まれます。審査後に、別の種別をご提案することがあります。
+  labels:
+    annual: Annual membership fee || 年会費
+    initiation: Initiation fee || 入会金
+    application: Application fee || 申込審査料
+    firstYear: First-year total || 初年度合計
+    incl: incl. tax || 税込
+    excl: excl. tax || 税抜
+    services: Services || サービス内容
+    adds: Adds || 追加されるサービス
+    includesPrev: Includes all services of || 次の種別のサービスをすべて含みます：
+    compare: Compare services || サービスの比較
+    included: Included || 含まれます
+    notIncluded: Not included || 含まれません
+    apply: Apply for this tier || この種別で申し込む
+    showAll: Show the full comparison || 比較表をすべて表示
+  # {tax} is the consumption tax rate in pricing.yaml
+  taxNote: Prices include {tax}% consumption tax. The price excluding tax is shown below each price for reference. || 価格は消費税{tax}%を含む税込価格です。参考として、税抜価格を各価格の下に併記しています。
+  # {rate} is replaced with the value in pricing.yaml
+  rateNote: Prices are in US dollars. || 日本円の金額は、1米ドル＝{rate}円の参考為替レートで米ドル価格を換算したものです。
+  tiers:
+    private-member:
+      name: Private Member
+      line: A baseline, and a clear view of how it moves. || ベースラインを確立し、その変化を見守る。
+      services: ["Basic Blood and Urine Testing || 基本的な血液・尿検査", "Core Biomarker Analysis || 主要バイオマーカーの分析", "Personal Health Profile Establishment || 個人健康プロファイルの作成", "ZOOOO Personal Health Model Initialization || ZOOOO個人健康モデルの初期化", "Metabolic and Inflammatory Marker Analysis || 代謝・炎症マーカーの分析", "Biological Baseline Report || 生体ベースラインレポート", "Quarterly Health Trend Analysis || 四半期ごとの健康傾向の分析", "Basic Personalized Health Optimization Recommendations || 健康維持に関する基本的な個別提案", "Annual Health Management Summary || 年次の健康管理サマリー"]
+    private-advanced:
+      name: Private Advanced
+      line: Genome, epigenome, metabolome and microbiome, read together. || ゲノム、エピゲノム、メタボローム、腸内細菌叢を合わせて読み解く。
+      services: ["Whole Genome Sequencing || 全ゲノムシーケンス", "Epigenetic Age Analysis || エピジェネティック年齢の分析", "Metabolomics Testing || メタボローム検査", "Gut Microbiome Testing || 腸内細菌叢検査", "Multidimensional Biological Data Integration || 多次元の生体データ統合", "ZOOOO Multidimensional Health State Modeling || ZOOOO多次元健康状態モデリング", "Monthly Health Trend Analysis || 月次の健康傾向の分析", "Personalized Health Optimization Strategy Updates || 個別の健康維持プランの更新", "Regular One-on-One Health Analysis Meetings || 定期的な個別面談"]
+    private-elite:
+      name: Private Elite
+      line: Joint multi-omics analysis, with a dedicated data team. || マルチオミクスの統合解析と、専任のデータ管理チーム。
+      services: ["Proteomics Testing || プロテオーム検査", "Advanced Metabolomics Analysis || 高度なメタボローム解析", "Immune and Inflammatory State Analysis || 免疫・炎症状態の分析", "Multi-Omics Joint Analysis || マルチオミクス統合解析", "High-Resolution Longitudinal Biological Modeling || 高解像度の縦断生体モデリング", "Personalized Health Risk Analysis || 個別の健康リスク分析", "Dedicated Health Data Management Team || 専任の健康データ管理チーム", "Advanced Health Scenario Analysis || 高度な健康シナリオ分析", "Regular Private Health Assessment Meetings || 定期的なプライベート健康評価面談", "Partner Medical Institution Coordination Services || 提携医療機関との連携サービス"]
+    private-sovereign:
+      name: Private Sovereign
+      line: A model instance and a team of your own. || 専用のモデルインスタンスと、専属のチーム。
+      services: ["Personalized Multi-Omics Testing Plan || 個別設計のマルチオミクス検査計画", "High-Frequency Biological Sample Monitoring || 高頻度の検体モニタリング", "Dedicated ZOOOO Personal Model Instance || 専用のZOOOO個人モデルインスタンス", "Longitudinal Biological Database || 縦断的な生体データベース", "Personalized Health Scenario Simulation || 個別の健康シナリオシミュレーション", "Cross-Institutional Health Data Integration || 複数機関の健康データ統合", "Private Health Data Management Team || 専属の健康データ管理チーム", "Optional Family Health Data Management || ご家族の健康データ管理（任意）", "Dedicated Health Management Coordinator || 専任の健康管理コーディネーター", "Personalized Long-Term Health Management Plan || 個別の長期健康管理計画", "Advanced Private Health Consultation and Data Analysis Meetings || 高度なプライベート健康相談とデータ分析面談", "Cross-Institutional Health Service Coordination || 複数機関にまたがる健康サービスの調整"]
+  policy:
+    title: Application fee and refund policy || 申込審査料と返金について
+    # {fee} is replaced with the application fee in the page's currency
+    lead: The application fee is {fee} including consumption tax ({feeExcl} excluding tax) for every tier. It pays for the review and screening of your application. || 申込審査料は、すべての会員種別で{fee}（税込、税抜{feeExcl}）です。お申し込みの審査にかかる費用に充てられます。
+    rule: The fee is non-refundable once the application has been submitted and the review process has commenced. || お申し込みの提出後、審査を開始した時点から、申込審査料は返金いたしません。
+    whateverTitle: This applies regardless of || 次のいずれの場合も同様です
+    whatever: ["Whether the application is approved || お申し込みが承認されたかどうか", "Whether you receive the tier you requested || ご希望の会員種別となったかどうか", "Whether a different tier is recommended || 別の会員種別をご提案したかどうか", "Whether the application is deferred || お申し込みが保留となったかどうか", "Whether the application is rejected || お申し込みが不承認となったかどうか"]
+    today: The form on this website does not charge you. After we receive your application, we reply by email with the application fee payment instructions and the relevant payment information. || 本サイトのフォームで料金が請求されることはありません。お申し込みを受け取ったのち、申込審査料のお支払い方法と必要な情報を、当社からメールでご返信します。
+    contract: Submitting the form is a request for review. It does not form a membership contract, which is concluded separately in writing after approval. You can withdraw by email before the review begins. || フォームの送信は、審査のお申し込みです。送信によって会員契約が成立することはなく、契約は承認後に別途書面で締結します。審査の開始前は、メールでお申し込みを取り消せます。
+    disclosureLink: Fees, payment, service timing and cancellation || 料金、お支払い、提供時期、解約について（特定商取引法に基づく表記）

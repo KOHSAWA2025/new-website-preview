@@ -1,21 +1,10 @@
-/* eslint-disable react-refresh/only-export-components */
-
 import type { Metadata } from 'next'
-import { notFound } from 'next/navigation'
-import { osnoteCopy, osnoteLocales, type OsNoteLocale } from '../../../../src/content/osnote'
-import { OsNotePage } from '../../../../src/views/OsNote'
-
+import { osnoteCopy, osnoteLocales, type OsNoteLocale } from '@/osnote/copy'
+import { OsNotePage } from '@/osnote/OsNotePage'
+import { SITE_URL } from '@/lib/i18n'
 type Props = { params: Promise<{ lang: string }> }
-
-const find = (lang: string): OsNoteLocale | undefined => osnoteLocales.find((l) => l === lang)
-
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const lang = find((await params).lang)
-  return lang ? { title: `${osnoteCopy[lang].privacyTitle} | Os‘Note` } : {}
+  const lang = (await params).lang as OsNoteLocale
+  return { title: `${osnoteCopy[lang].privacyTitle} | Os‘Note`, icons: { icon: '/favicon.svg' }, alternates: { canonical: `${SITE_URL}/osnote/${lang}/privacy`, languages: Object.fromEntries(osnoteLocales.map((l) => [l, `${SITE_URL}/osnote/${l}/privacy`])) } }
 }
-
-export default async function Page({ params }: Props) {
-  const lang = find((await params).lang)
-  if (!lang) notFound()
-  return <OsNotePage kind="privacy" lang={lang} />
-}
+export default async function Page({ params }: Props) { return <OsNotePage kind="privacy" lang={(await params).lang as OsNoteLocale} /> }

@@ -1,0 +1,62 @@
+meta:
+  title: Technology, Data & Operational Security || テクノロジー・データ・運用セキュリティ
+  description: Protection for algorithms, AI models, research data, facilities and laboratories, combining digital security, sensing and robotics on ZOOOO Engine. || アルゴリズム、AIモデル、研究データ、施設、ラボの保護。デジタルセキュリティ、センシング、ロボティクスをZOOOO Engineで統合します。
+hero:
+  title: Technology, Data & Operational Security || テクノロジー・データ・運用セキュリティ
+  lead: What you know, and the places where you work, protected as one system. || 知的資産と、その仕事が行われる場所を、一つのシステムとして守る。
+overview:
+  title: Safety is a property of the whole system || 安全は、システム全体の特性である
+  text:
+    - Incidents rarely start with one large failure. They start with weak signals in different places, such as an unusual login, a door left open or a freezer slowly warming. || 事故が一つの大きな故障から始まることは、多くありません。いつもと違うログイン、開いたままの扉、少しずつ温度が上がる冷凍庫。離れた場所の弱い兆候から始まります。
+    - We design digital and physical protection together on ZOOOO Engine, so that signals can be read in relation to each other and responses can be tested before they are needed. || 当社は、デジタルと物理の保護をZOOOO Engineの上で一体として設計します。兆候を互いに関連付けて読み取り、必要になる前に対応を検証するためです。
+  protectTitle: What we protect || 保護の対象
+  protect: ["Core Algorithms || 中核アルゴリズム", "AI Models || AIモデル", "Scientific Research Data || 科学研究データ", "Intellectual Property || 知的財産", "Personal Information || 個人情報", "Digital Infrastructure || デジタルインフラ", "Physical Facilities || 物理施設", "Laboratory Environments || ラボ環境"]
+digital:
+  title: Digital security infrastructure || デジタルセキュリティ基盤
+  items:
+    - { title: "Data Isolation || データの分離", text: "Projects and customers kept apart || プロジェクトやお客様ごとに分離" }
+    - { title: "Encrypted Storage || 暗号化保存", text: "Data unreadable without its key || 鍵なしでは読み取れない保存方式" }
+    - { title: "Identity Authentication || 本人認証", text: "Who is asking || 誰からの要求かを確認" }
+    - { title: "Access Control || アクセス制御", text: "What may be reached || 到達できる範囲を制限" }
+    - { title: "Permission Management || 権限管理", text: "Who may change what, and until when || 誰が、何を、いつまで変更できるか" }
+    - { title: "Activity Auditing || 操作の監査", text: "What was done, and when || 何が、いつ行われたかの記録" }
+    - { title: "Secure Data Exchange || 安全なデータ交換", text: "Protected transfer between parties || 組織間の保護された受け渡し" }
+models:
+  title: Data and AI model protection || データとAIモデルの保護
+  text: Models, training data and research records carry years of work. We protect them by deciding, for each asset, who can use it, who can copy it, and how its use is recorded. || モデル、学習データ、研究記録には、長年の成果が詰まっています。資産ごとに、誰が利用でき、誰が複製でき、利用をどう記録するかを定めて保護します。
+  items:
+    - { title: "Intellectual Property Protection || 知的財産の保護", text: "Algorithms and unpublished findings are separated from general systems and shared only with named people. || アルゴリズムや未公表の知見を一般のシステムから切り離し、指名された担当者のみが扱えるようにします。" }
+    - { title: "AI Model and Research Data Protection || AIモデルと研究データの保護", text: "Use can be offered without handing over the model itself, and data can be processed without being released. || モデル自体を渡さずに利用を提供し、データを外部に出さずに処理する設計です。" }
+physical:
+  title: Physical security systems || 物理セキュリティシステム
+  text: Buildings, rooms and equipment are represented as one changing state, not as a set of separate alarms. || 建物、部屋、機器を、個別の警報の集まりではなく、変化し続ける一つの状態として扱います。
+  items:
+    - { title: "Facility Monitoring || 施設モニタリング", text: "Entrances, rooms and utilities in one view || 出入口、部屋、設備を一つの画面で把握" }
+    - { title: "Environmental Sensing || 環境センシング", text: "Temperature, humidity, air and similar conditions || 温度、湿度、空気などの環境条件" }
+    - { title: "Risk Detection and Early Warning || リスク検知と早期警戒", text: "Attention drawn to weak signals before an incident || 事故に至る前の弱い兆候に注意を喚起" }
+robotics:
+  title: Robotics and intelligent monitoring || ロボティクスとインテリジェントモニタリング
+  text: Fixed sensors see the same place all the time. Robots can go and look. AI relates what both of them report, and people decide what happens next. || 固定センサーは同じ場所を見続けます。ロボットは現場へ確かめに行けます。AIは双方の情報を関連付け、次の行動は人が決めます。
+  loop:
+    - { title: "Sense || 検知", text: "Sensors and cameras report changes in the environment. || センサーやカメラが環境の変化を伝えます。" }
+    - { title: "Relate || 関連付け", text: "ZOOOO Engine compares them with the expected state and other events. || ZOOOO Engineが、想定される状態やほかの事象と照合します。" }
+    - { title: "Verify || 確認", text: "A robotic system or a person checks the location. || ロボットシステムまたは担当者が現場を確認します。" }
+    - { title: "Respond || 対応", text: "Authorized staff act, following a procedure tested in advance. || 権限を持つ担当者が、事前に検証した手順に沿って対応します。" }
+    - { title: "Record || 記録", text: "Signals, decisions and actions are kept for review. || 兆候、判断、対応を記録し、振り返りに用います。" }
+  items: ["Intelligent Robotic Security Systems || インテリジェント警備ロボットシステム", "Intelligent Monitoring || インテリジェントモニタリング", "Abnormal Behavior Detection || 異常行動の検知"]
+laboratory:
+  title: Laboratory and operational safety || ラボと運用の安全
+  text: A laboratory adds its own risks, including samples that spoil, equipment that must stay calibrated and procedures that need authorization. || ラボには特有のリスクがあります。劣化する試料、校正を維持すべき機器、許可を要する手順などです。
+  items:
+    - { title: "Equipment Safety Management || 機器の安全管理", text: "Condition, maintenance and safe-use limits || 状態、保守、安全な使用範囲" }
+    - { title: "Laboratory Safety Control || ラボの安全管理", text: "Access to rooms, materials and procedures || 部屋、材料、手順へのアクセス管理" }
+    - { title: "Scenario Simulation || シナリオシミュレーション", text: "Failures and responses rehearsed in a model || 故障と対応をモデル上で事前に検証" }
+osnote:
+  title: Os' Note, a finished example || Os' Note：かたちになった一例
+  text: Os' Note is our private notebook for iPhone. Notes are encrypted with AES-256 and stay on the device. There is no account, and we cannot read what you write. || Os' Noteは、iPhone用のプライベートノートです。ノートはAES-256で暗号化され、端末の中に保管されます。アカウント登録はなく、当社が内容を読むこともできません。
+  link: See Os' Note || Os' Noteを見る
+  alt: Os' Note notebook screen on iPhone || iPhoneで表示したOs' Noteのノート一覧画面
+cta:
+  title: Describe what you need to protect || 守りたいものをお聞かせください
+  text: Every system is specified for its site. A general description is enough to begin, so please leave out details of existing weaknesses. || システムは現場ごとに設計します。最初は概要で十分です。現在の弱点に関する詳細は記載しないでください。
+  link: Contact us || お問い合わせ

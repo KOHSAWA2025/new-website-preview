@@ -1,0 +1,47 @@
+# Company Information, from the previous website.
+meta:
+  title: Company Information || 会社情報
+  description: Company overview, mission and business of Os' Lab Co., Ltd. || オーズラボ株式会社の会社概要、設計思想、事業内容。
+hero:
+  kicker: ABOUT || 会社情報
+  headline: Os' Lab. || オーズラボ株式会社
+  subtext: Os' Lab Co., Ltd. Decision Intelligence Platform company. || 意思決定インテリジェンス・プラットフォーム企業
+overview:
+  kicker: COMPANY OVERVIEW || 会社概要
+  headline: Corporate information. || 法人情報
+  companyNameEn: Os' Lab Co., Ltd.
+  companyNameJa: オーズラボ株式会社
+  positioning: Decision Intelligence Platform company || 意思決定インテリジェンス・プラットフォーム企業
+  facts:
+    - label: Establishment || 設立
+      value: January 2025 || 2025年1月
+    - label: Address || 所在地
+      value: Twin Towers South 17F, 1-13-1 Umeda, Kita-ku, Osaka || 大阪市北区梅田1－13－1 ツインタワーズ・サウス17階
+    - label: Phone || 電話
+      value: 06-7777-3966 (Main) || 06-7777-3966（代）
+    - label: Email || メール
+      value: oslab-notify@oslab.co.jp
+  leadership:
+    label: Leadership & Advisors || 役員・顧問
+    people:
+      - role: Chairman || 取締役会長
+        name: Jin TAKATSUKASA || 鷹司　仁
+      - role: President & CEO || 取締役社長　CEO
+        name: Kenji OHSAWA || 大澤顕治
+mission:
+  kicker: MISSION / PHILOSOPHY || ミッション / 設計思想
+  headline: Model from constraints. Not correlation. || 相関ではなく、制約から学習する。
+  statements:
+    - Compute complex systems. Engineer decisions. || 複雑系を計算し、意思決定を設計する。
+    - Learn from geometry, conservation, and dynamics. || 幾何・保存則・ダイナミクスに立脚する。
+    - Treat causality as structure. Build mechanisms. || 因果の核心を「構造」として扱う。メカニズムを構築する。
+  paragraphs:
+    - 'Os'' Lab builds a Decision Intelligence Platform for complex real-world systems. ZOOOO is our core model foundation: it learns state and mechanism from constraints—geometry, conservation, and dynamics—not from correlation alone. || オーズラボ株式会社は、複雑な実世界システムを対象とした意思決定インテリジェンス基盤を構築します。ZOOOO はその中核となるモデル基盤であり、相関ではなく、幾何・保存則・ダイナミクスといった制約から、状態と機構を学習します。'
+whatWeDo:
+  kicker: WHAT WE DO || 事業
+  headline: From model to decision infrastructure. || モデルを、意思決定インフラへ。
+  subtext: 'We operationalize ZOOOO through a unified platform: integration, simulation, and intelligence—built as one system. || ZOOOO を中核に、統合・シミュレーション・インテリジェンスを一つのシステムとして運用可能にする。'
+  bullets:
+    - Zoooo Platform (Core / Simulation / Intelligence) || Zoooo Platform（Core / Simulation / Intelligence）
+    - AI + simulation for mechanistic modeling || AI + シミュレーションによるメカニズムモデル
+    - Decision systems with traceable mechanisms || 追跡可能な意思決定システム

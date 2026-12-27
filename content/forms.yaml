@@ -1,0 +1,138 @@
+common:
+  required: Required || 必須
+  optional: Optional || 任意
+  select: Please select || 選択してください
+  send: Send || 送信する
+  sending: Sending… || 送信しています…
+  fixTitle: Please check these fields || 次の項目をご確認ください
+  errors:
+    required: Please fill in this field. || 入力してください。
+    select: Please choose an option. || 選択してください。
+    email: Please enter an email address such as name@example.com. || name@example.com の形式で入力してください。
+    long: This text is too long. || 文字数が上限を超えています。
+    accept: Please confirm this item. || 確認のうえ、チェックを入れてください。
+    fileType: Please attach PDF, Excel (.xlsx) or CSV files only. || PDF、Excel（.xlsx）、CSVのみ添付できます。
+    fileSize: "The files are too large. The limit is 3 MB in total. || ファイルが大きすぎます。合計3 MBまでです。"
+    fileCount: Please attach up to 3 files. || 添付できるのは3件までです。
+    rate: Several messages were sent in a short time. Please wait a few minutes and try again. || 短時間に複数回送信されました。数分待ってから、もう一度お試しください。
+    server: Your message could not be sent, and nothing was submitted. Please try again, or write to oslab-notify@oslab.co.jp. || 送信できませんでした。内容は受け付けられていません。もう一度お試しいただくか、oslab-notify@oslab.co.jp までご連絡ください。
+  success:
+    reference: Your reference || 受付番号
+    mailed: We sent a confirmation to || 確認メールの送信先：
+    notMailed: We received your message, but the confirmation email could not be delivered. Please note the reference above. || お申し込みは受け付けましたが、確認メールをお送りできませんでした。上の受付番号をお控えください。
+    nextTitle: What happens next || 今後の流れ
+    back: Back to the home page || トップページへ
+  privacyLink: Read the privacy policy || プライバシーポリシーを読む
+  addFile: Add files || ファイルを追加
+  removeFile: Remove || 削除
+contact:
+  submit: Send message || 送信する
+  sections: { subject: "Subject || お問い合わせの種類", you: "About you || お客様について", message: "Message || 内容" }
+  fields:
+    category:
+      label: Subject || 種類
+      options: { general: "General corporate inquiry || 会社全般について", research: "Research collaboration || 共同研究について", partnership: "Business partnership || 事業提携について", technology: "Technology or product inquiry || 技術・製品について", media: "Media and other || 報道・その他" }
+    organization: { label: "Organization || 会社・組織名" }
+    name: { label: "Name || お名前" }
+    email: { label: "Email || メールアドレス" }
+    message: { label: "Message || お問い合わせ内容", hint: "Please leave out passwords and confidential material. || パスワードや機密情報は記載しないでください。" }
+    privacy: { label: "I agree to the privacy policy. || プライバシーポリシーに同意します。" }
+  success:
+    title: Your message has arrived. || お問い合わせを受け付けました。
+    text: Thank you for writing to Os' LAB. || オーズラボへご連絡いただき、ありがとうございます。
+    next: ["The responsible team reads your message. || 担当チームが内容を確認します。", "We reply to the email address you gave us. || ご入力いただいたメールアドレスへ返信します。"]
+  mail:
+    subject: We received your inquiry || お問い合わせを受け付けました
+    intro: Thank you for contacting Os' LAB. Your inquiry has been received. || オーズラボへお問い合わせいただき、ありがとうございます。内容を受け付けました。
+cloudLab:
+  meta:
+    title: Request Access to ZOOOO Cloud Lab || ZOOOO Cloud Labのご利用相談
+    description: Submit an experimental service inquiry to ZOOOO Cloud Lab. Every request is reviewed by our scientific team. || ZOOOO Cloud Labへの実験サービスのご相談。すべてのご依頼を科学チームが審査します。
+  title: Request Access to ZOOOO Cloud Lab || ZOOOO Cloud Labのご利用相談
+  lead: Connect your research workflow with real-world biological experimentation through Os' LAB. || オーズラボを通じて、研究ワークフローを現実の生物実験へつなげてください。
+  intro: Access is granted project by project. Our scientific and operational team reads every request before we reply. || ご利用は、プロジェクトごとに承認します。科学と運用の担当チームが、すべてのご依頼に目を通してからお返事します。
+  reviewTitle: How we review || 審査の流れ
+  review:
+    - { title: "Reading || 内容の確認", text: "We check that your objective and requirements are clear. || 目的と要件が明確かを確認します。" }
+    - { title: "Feasibility || 実施可能性", text: "Scientists assess the design, materials, equipment and safety. || 設計、材料、機器、安全性を専門家が評価します。" }
+    - { title: "Reply || ご回答", text: "We answer with questions, a proposed scope or a reason for declining. || ご質問、業務範囲のご提案、またはお引き受けできない理由をお伝えします。" }
+    - { title: "Quotation || お見積もり", text: "If the work is feasible, you receive an individual quotation without obligation. || 実施可能な場合、個別にお見積もりします。発注の義務はありません。" }
+  privacyTitle: Confidentiality || 機密の取り扱い
+  privacy: Your request is used only to evaluate and answer it. Please leave out unpublished sequences, structures and personal health information. If confidential detail is needed, we will agree on how to exchange it first. || ご記入内容は、審査とご回答のためにのみ使用します。未公開の配列や構造、個人の健康情報は記載しないでください。機密情報が必要な場合は、先に受け渡し方法を取り決めます。
+  submit: Submit request || 相談内容を送信する
+  sections: { you: "Your organization || ご所属", project: "Your research || 研究について", files: "Protocol files || プロトコルのファイル", confirm: "Confirmation || ご確認" }
+  fields:
+    organization: { label: "Organization || 会社・組織名" }
+    name: { label: "Contact person || ご担当者名" }
+    email: { label: "Business email || 業務用メールアドレス" }
+    researchArea: { label: "Research area || 研究分野", hint: "For example: oncology, metabolism, neuroscience || 例：腫瘍学、代謝、神経科学" }
+    protocolType:
+      label: Submission method || 依頼の方法
+      options: { standard: "Standard protocol || 標準プロトコル", custom: "Custom protocol for feasibility review || カスタムプロトコル（実施可能性の審査）", atlas: "Instrument Atlas access || Instrument Atlasの利用相談", unsure: "Not decided yet || まだ決まっていない" }
+    preferredService: { label: "Preferred service || ご希望のサービス", hint: "The type of experiment or assay you have in mind || お考えの実験やアッセイの種類" }
+    requirements: { label: "Experimental requirements || 実験の要件", hint: "Objective, model, groups and controls, number of samples, measurements and the data you need || 目的、モデル、実験群と対照群、試料数、測定項目、必要なデータ" }
+    additional: { label: "Additional information || その他", hint: "Schedule, sample origin, shipping or biosafety points || 日程、試料の由来、輸送、バイオセーフティに関する事項" }
+    files: { label: "Attachments || 添付ファイル", hint: "PDF, Excel (.xlsx) or CSV, up to 3 files and 3 MB in total || PDF、Excel（.xlsx）、CSV。3件まで、合計3 MBまで" }
+    review: { label: "I understand that access and services depend on review and are not guaranteed. || ご利用とサービスの提供には審査があり、保証されるものではないことを理解しました。" }
+    privacy: { label: "I agree to the privacy policy. || プライバシーポリシーに同意します。" }
+  success:
+    title: Your request is with our team. || ご相談内容を受け付けました。
+    text: Thank you for your interest in ZOOOO Cloud Lab. || ZOOOO Cloud Labにご関心をお寄せいただき、ありがとうございます。
+    next: ["Our team checks your objective and requirements. || 担当チームが目的と要件を確認します。", "We assess feasibility and may contact you with questions. || 実施可能性を評価し、必要に応じてご質問をお送りします。", "If the work is feasible, we prepare an individual quotation. You are free to decline it. || 実施可能な場合、個別の見積書を作成します。お断りいただいても構いません。"]
+  mail:
+    subject: We received your Cloud Lab request || ZOOOO Cloud Labのご相談を受け付けました
+    intro: Thank you for your interest in ZOOOO Cloud Lab. Your request has been received and passed to our review team. || ZOOOO Cloud Labにご関心をお寄せいただき、ありがとうございます。ご相談内容を受け付け、審査チームに引き継ぎました。
+membership:
+  meta:
+    title: Apply for Private Membership || プライベートメンバーシップのお申し込み
+    description: Application for private membership in the Os' LAB Precision Health service. Every application is reviewed individually. || オーズラボ プレシジョンヘルスのプライベートメンバーシップへのお申し込み。一件ずつ個別に審査します。
+  title: Apply for Private Membership || プライベートメンバーシップのお申し込み
+  lead: An individualized approach to biological intelligence and long-term health management. || 一人ひとりに向き合う、生体インテリジェンスと長期的な健康管理。
+  intro: Each application is read in person and considered individually. Please apply in your own name. || お申し込みは、担当者が一件ずつ読み、個別に検討します。ご本人のお名前でお申し込みください。
+  reviewTitle: How we consider an application || 審査の流れ
+  review:
+    - { title: "Application || お申し込み", text: "You tell us who you are and what you hope to understand. || ご自身のことと、知りたいことをお聞かせください。" }
+    - { title: "Our reply || 当社からの返信", text: "After we receive your application, we reply by email with the payment instructions for the application fee. || お申し込みを受け取ったのち、申込審査料のお支払い方法をメールでご返信します。" }
+    - { title: "Review || 審査", text: "We consider suitability, capacity and the appropriate tier. || 適合性、受け入れ体制、適切な会員種別を検討します。" }
+    - { title: "Decision || 結果", text: "You receive an invitation, a question, another proposal, a deferral or a refusal. || ご招待、ご質問、別のご提案、保留、または不承認のいずれかをお伝えします。" }
+  privacyTitle: Discretion || 秘密の保持
+  privacy: Your application is seen only by the people who review it. Please do not send medical records or test results here. If they are needed, we will arrange a protected way to receive them. || お申し込み内容を見るのは、審査の担当者だけです。医療記録や検査結果は、ここではお送りにならないでください。必要な場合は、保護された受け渡し方法をご用意します。
+  submit: Submit application || 申し込みを送信する
+  sections: { you: "About you || ご本人について", membership: "Membership || メンバーシップ", policy: "Application policy || 申込条件", confirm: "Acknowledgements || ご確認事項" }
+  fields:
+    name: { label: "Full legal name || 氏名（本名）" }
+    country: { label: "Country or region of residence || お住まいの国・地域" }
+    email: { label: "Business or professional email || 業務用メールアドレス" }
+    phone: { label: "Contact information || ご連絡先", hint: "Telephone number, with the country code if outside Japan || 電話番号（日本国外の場合は国番号から）" }
+    tier: { label: "Preferred membership tier || ご希望の会員種別" }
+    objectives: { label: "Primary health management objectives || 健康管理の主な目的", hint: "What you would like to understand or follow over time. Please do not include diagnoses or test results. || 理解したいこと、長く見守りたいこと。診断名や検査結果は記載しないでください。" }
+    healthData:
+      label: Existing health data || 既存の健康データ
+      hint: Only whether it exists. Please do not send it. || 有無のみお知らせください。データは送らないでください。
+      options: { recent: "Examination records from the last two years || 過去2年以内の健診記録がある", long: "Records over several years || 数年分の記録がある", omics: "Genomic or other omics data || ゲノムなどのオミクスデータがある", none: "Little or none || ほとんどない" }
+    additional: { label: "Relevant additional information || その他" }
+    ackFee: { label: "I understand that the application fee is {fee} including consumption tax ({feeExcl} excluding tax). || 申込審査料が{fee}（税込、税抜{feeExcl}）であることを理解しました。" }
+    ackRefund: { label: "I accept that the application fee is non-refundable once the application has been submitted and the review has commenced. || お申し込みの提出後、審査を開始した時点から申込審査料が返金されないことに同意します。" }
+    ackScreening: { label: "I understand that every application goes through a screening process. || すべてのお申し込みに審査があることを理解しました。" }
+    ackTier: { label: "I understand that I may be offered a different membership tier. || 別の会員種別を提案される場合があることを理解しました。" }
+    ackReject: { label: "I understand that my application may be deferred or rejected. || お申し込みが保留または不承認となる場合があることを理解しました。" }
+    ackMedical: { label: "I understand that this service supports health management and is not medical diagnosis or treatment. || 本サービスは健康管理の支援であり、医学的な診断や治療ではないことを理解しました。" }
+    privacy: { label: "I agree to the privacy policy and its data processing terms. || プライバシーポリシーと、そこに定めるデータの取り扱いに同意します。" }
+  success:
+    title: Your application has been received. || お申し込みを受け付けました。
+    text: Submission does not guarantee membership. We consider each application individually. || お申し込みは、ご入会をお約束するものではありません。一件ずつ個別に審査します。
+    next: ["We check that the application is complete. || お申し込み内容がそろっているかを確認します。", "We reply to you by email with the application fee payment instructions and the relevant payment information. No charge has been made. || 申込審査料のお支払い方法と必要な情報を、メールでご返信します。現時点で料金は発生していません。", "After review we inform you of our decision. || 審査後、結果をお知らせします。"]
+  mail:
+    subject: We received your membership application || メンバーシップのお申し込みを受け付けました
+    intro: Thank you for your interest in private membership. Your application has been received. Submission does not guarantee membership, and no charge has been made. A member of our team will reply separately with the application fee payment instructions. || プライベートメンバーシップにご関心をお寄せいただき、ありがとうございます。お申し込みを受け付けました。お申し込みはご入会をお約束するものではなく、現時点で料金は発生していません。申込審査料のお支払い方法は、担当者から別途ご返信します。
+mail:
+  greeting: Dear {name}, || {name} 様
+  greetingNoName: Hello, || お客様
+  reference: Reference || 受付番号
+  received: Received || 受付日時
+  review: How it is reviewed || 審査・確認について
+  reviewText: A member of our team reads every message. It is shared only with the people who need it to answer you. || すべてのご連絡を担当者が確認します。内容は、ご回答に必要な担当者のみが共有します。
+  next: Next steps || 今後の流れ
+  confidentiality: Confidentiality || 機密の取り扱い
+  confidentialityText: Please do not reply with passwords, medical records or unpublished research data. This message is intended for the person who contacted us. If you did not, please disregard it. || パスワード、医療記録、未公開の研究データは、返信メールに記載しないでください。このメールは、お問い合わせいただいたご本人に宛てたものです。お心当たりがない場合は、破棄してください。
+  contact: Corporate contact || 会社の連絡先

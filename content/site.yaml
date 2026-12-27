@@ -1,0 +1,68 @@
+# Shared texts. Every text is written as: English || Japanese
+brand: Os' LAB
+slogan: Uncharted.
+companyName: Os' Lab Co., Ltd. || オーズラボ株式会社
+# Shown on the company, Os' Note and legal pages.
+appStoreName:
+  title: Developer name on the App Store || App Storeに表示されるデベロッパ名
+  text: This website is published by Os' Lab Co., Ltd. Os' Note is distributed on the App Store through an Apple developer account registered under the name OZ LABO K.K. The developer name shown on the App Store therefore differs from the company name on this website. For questions about either, please use the contact details on this website. || 本サイトは、オーズラボ株式会社（英文表記：Os' Lab Co., Ltd.）が運営しています。Os' NoteのApp Storeでの配信には、「OZ LABO K.K.」の名称で登録されたApple Developerアカウントを使用しています。そのため、App Storeに表示されるデベロッパ名は、本サイトの会社名と異なります。いずれについても、お問い合わせは本サイトの連絡先で承ります。
+address: Twin Towers South 17F, 1-13-1 Umeda, Kita-ku, Osaka, Japan || 大阪市北区梅田1－13－1 ツインタワーズ・サウス17階
+phone: 06-7777-3966
+email: oslab-notify@oslab.co.jp
+poweredBy: Powered by ZOOOO Engine. || Powered by ZOOOO Engine.
+meta:
+  description: Os' LAB builds the ZOOOO Engine, one computational foundation for drug discovery, remote biological experiments, security and precision health. || オーズラボは、創薬、遠隔生物実験、セキュリティ、プレシジョンヘルスを支える計算基盤「ZOOOO Engine」を自社で開発しています。
+nav:
+  business: Business || 事業
+  engine: ZOOOO Engine
+  products: Products || 製品
+  company: Company || 会社情報
+  contact: Contact || お問い合わせ
+  menu: Menu || メニュー
+  close: Close || 閉じる
+  skip: Skip to main content || 本文へ移動
+  home: Os' LAB home || オーズラボ トップページ
+  language: 日本語 || English
+footer:
+  statement: An independent technology company building intelligent infrastructure across biological science, drug discovery, real-world experimentation, security and personalized biological intelligence. || 生命科学、創薬、実世界での実験、セキュリティ、個人の生体インテリジェンス。これらを支える知的基盤を自ら築く、独立系テクノロジー企業です。
+  applications: Applications || お申し込み
+  cloudLab: Request access to Cloud Lab || Cloud Labのご利用相談
+  membership: Apply for Private Membership || プライベートメンバーシップのお申し込み
+  legalTitle: Legal || 法的事項
+  privacy: Privacy policy || プライバシーポリシー
+  legal: Legal notices || 法的表示・注意事項
+  commerce: Commercial transactions disclosure || 特定商取引法に基づく表記
+  osnotePrivacy: Os' Note privacy policy || Os' Note プライバシーポリシー
+  osnoteSupport: Os' Note support || Os' Note サポート
+divisions:
+  - key: drug-discovery
+    name: AI-Driven Drug Discovery & Development || AI創薬・医薬品開発
+    short: Drug Discovery || AI創薬
+    line: Molecular and biological intelligence, from hypothesis to experimental validation. || 仮説の立案から実験による検証まで、分子と生体を計算で読み解きます。
+    graphic: Illustration of a folded protein backbone || 折りたたまれたタンパク質骨格のイラスト
+  - key: cloud-lab
+    name: ZOOOO Cloud Lab
+    short: Cloud Lab
+    line: Remote biological experiments, requested digitally and performed in Osaka. || デジタルで依頼し、大阪のラボで実施する遠隔生物実験サービスです。
+    graphic: Illustration of a microplate filling well by well || マイクロプレートが順に満たされていくイラスト
+  - key: security
+    name: Technology, Data & Operational Security || テクノロジー・データ・運用セキュリティ
+    short: Security || セキュリティ
+    line: Protection for algorithms, research data, facilities and laboratories. || アルゴリズム、研究データ、施設、ラボをまとめて守ります。
+    graphic: Illustration of overlapping sensor coverage on a floor plan || 平面図上に重なるセンサー範囲のイラスト
+  - key: precision-health
+    name: Precision Health & Longevity || プレシジョンヘルス・ロンジェビティ
+    short: Precision Health || プレシジョンヘルス
+    line: Personal biological intelligence for a small, selected membership. || 審査を経た会員のための、個人単位の生体インテリジェンスです。
+    graphic: Illustration of biological signals traced around a year || 一年をめぐる生体シグナルの軌跡のイラスト
+ui:
+  explore: Explore || 詳しく見る
+  division: Division || 事業
+  openAll: Open all stages || すべて開く
+  closeAll: Close all stages || すべて閉じる
+  planned: In preparation || 準備中
+  illustration: Illustration || イラスト
+  notFoundTitle: This page is not on the map. || お探しのページが見つかりません。
+  notFoundText: The address may have changed with our new website. || サイトのリニューアルに伴い、アドレスが変わった可能性があります。
+  backHome: Go to the home page || トップページへ
+  relatedDivision: Relevant division || 関連事業

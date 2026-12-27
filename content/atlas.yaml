@@ -1,0 +1,103 @@
+meta:
+  title: Instrument Atlas
+  description: A public demonstration of Instrument Atlas, the laboratory digital twin of ZOOOO Cloud Lab. || ZOOOO Cloud Labのデジタルツイン「Instrument Atlas」の公開デモです。
+hero:
+  title: Instrument Atlas
+  lead: The laboratory as a connected digital environment. || ラボを、一つのつながったデジタル環境として。
+ui:
+  demo: Simulated demonstration || シミュレーションによるデモ
+  demoText: Representative equipment and scripted events. No live data is shown. || 代表的な機器と、あらかじめ用意したイベントです。実データは表示していません。
+  workflow: Workflow || ワークフロー
+  play: Play || 再生
+  pause: Pause || 一時停止
+  prev: Previous step || 前の手順
+  next: Next step || 次の手順
+  reset: Reset view || 表示を戻す
+  steps: Steps || 手順
+  completed: Completed || 完了
+  ongoing: Ongoing || 実施中
+  pending: Pending || 未実施
+  progress: Progress || 進捗
+  equipment: Selected equipment || 選択中の機器
+  role: Role in this workflow || この工程での役割
+  state: State || 状態
+  active: In use || 使用中
+  idle: Idle || 待機中
+  parameters: Key parameters || 主要パラメーター
+  source: Data source || データの出所
+  sourceValue: Demonstration || デモ
+  events: Event history || イベント履歴
+  started: started || 開始
+  finished: completed || 完了
+  hint: Drag to turn. Select equipment for details. || ドラッグで回転します。機器を選ぶと詳細を表示します。
+  loading: Loading the laboratory… || ラボを読み込んでいます…
+  noWebgl: The 3D view needs WebGL, which this browser does not provide. The steps and events still work. || このブラウザではWebGLを利用できないため、3D表示ができません。手順とイベントはご覧いただけます。
+  viewLabel: 3D view of a demonstration laboratory || デモ用ラボの3D表示
+workflows:
+  assay:
+    title: Plate assay || プレートアッセイ
+    text: A sealed plate is opened, filled with cells, incubated, mixed with reagent and read. || 密封されたプレートを開け、細胞を加え、培養し、試薬を混ぜて測定します。
+    stations: ["Seal remover || シール剥離装置", "Cell dispenser || 細胞分注装置", "Incubator || インキュベーター", "Liquid handler || 自動分注装置", "Robotic arm || ロボットアーム", "Heater shaker || 加温振とう装置", "Plate centrifuge || プレート遠心機", "Plate reader || プレートリーダー"]
+    steps:
+      - { title: "Remove the plate seal || シールを剥がす", param: "" }
+      - { title: "Dispense cells into every well || 各ウェルに細胞を分注", param: "" }
+      - { title: "Move the plate into the incubator || インキュベーターに入れる", param: "" }
+      - { title: "Take the plate out || プレートを取り出す", param: "" }
+      - { title: "Add detection reagent || 検出試薬を加える", param: "" }
+      - { title: "Pick up the plate || プレートをつかむ", param: "" }
+      - { title: "Shake to mix || 振とうして混ぜる", param: "" }
+      - { title: "Spin the plate || プレートを遠心する", param: "500 g, 60 s || 500 g、60秒" }
+      - { title: "Read luminescence || 発光を測定", param: "" }
+  open_bench:
+    title: Weigh and read || 秤量と測定
+    text: An empty plate is weighed, filled, weighed again, shaken and read, with a small arm carrying it between stations. || 空のプレートを秤量し、分注後に再び秤量し、振とうして測定します。小型アームが装置間を運びます。
+    stations: ["Pipetting robot || 分注ロボット", "Robotic arm || ロボットアーム", "Balance || 電子天秤", "Plate shaker || プレートシェーカー", "Plate reader || プレートリーダー"]
+    steps:
+      - { title: "Tare the empty plate || 空のプレートで風袋引き", param: "" }
+      - { title: "Pick up tips || チップを装着", param: "8 channels || 8チャンネル" }
+      - { title: "Dispense dye || 色素を分注", param: "" }
+      - { title: "Pick up the plate || プレートをつかむ", param: "" }
+      - { title: "Weigh the filled plate || 分注後のプレートを秤量", param: "" }
+      - { title: "Lock the plate || プレートを固定", param: "" }
+      - { title: "Shake to mix || 振とうして混ぜる", param: "200 rpm, 30 s || 200 rpm、30秒" }
+      - { title: "Read absorbance || 吸光度を測定", param: "450 nm || 450 nm" }
+  analytical:
+    title: Sample to chromatography || 試料からクロマトグラフィーへ
+    text: Coded tubes are identified, small drops are transferred by sound, solvent is added and the samples are run. || コード付きチューブを識別し、音波で微小液滴を移送し、溶媒を加えて分析します。
+    stations: ["Tube code reader || チューブコードリーダー", "Acoustic dispenser || 音響式分注装置", "Bulk dispenser || バルク分注装置", "Liquid chromatograph || 液体クロマトグラフ"]
+    steps:
+      - { title: "Read the rack label || ラックのラベルを読む", param: "" }
+      - { title: "Read all tube codes || すべてのチューブコードを読む", param: "96 tubes || 96本" }
+      - { title: "Survey the source wells || ソースウェルを調べる", param: "" }
+      - { title: "Transfer drops into the plate || 液滴をプレートに移す", param: "" }
+      - { title: "Set the solvent volume || 溶媒量を設定", param: "" }
+      - { title: "Add solvent to every well || 各ウェルに溶媒を加える", param: "" }
+      - { title: "Start the run and record || 分析を開始して記録", param: "" }
+provenance:
+  title: You will always know what kind of data you are looking at || 表示しているデータの種類を、常に明示します
+  text: Instrument Atlas is designed to label every value with its origin. This public page contains demonstration data only. || Instrument Atlasは、すべての値に出所を表示するよう設計しています。この公開ページにあるのは、デモ用データのみです。
+  items:
+    - { title: "Verified || 検証済み", text: "Read from an instrument or a confirmed system event. || 機器からの読み取り値、または確認済みのシステムイベント。" }
+    - { title: "Estimated || 推定", text: "Calculated from a schedule or a model, not measured. || 予定やモデルから算出した値。実測値ではありません。" }
+    - { title: "Demonstration || デモ", text: "Prepared for presentation. Not connected to any instrument. || 説明のために用意した内容。機器とは接続していません。" }
+customer:
+  title: What approved customers will see || 承認済みのお客様に表示する内容
+  text: Authorized access is in preparation. Detailed information about an experiment will be limited to the customer it belongs to. || 承認済みのお客様向けの閲覧機能は準備中です。実験の詳細情報は、その実験のお客様だけに公開します。
+  items:
+    - { title: "Laboratory space || ラボ空間", text: "Equipment locations and operating status, where real data is available || 機器の配置と、実データがある場合の稼働状況" }
+    - { title: "Stage and progress || 工程と進捗", text: "Completed, ongoing and pending steps || 完了、実施中、未実施の手順" }
+    - { title: "Parameters and events || パラメーターとイベント", text: "Key values and the history of execution || 主要な値と実施の履歴" }
+    - { title: "Exceptions || 異常", text: "Equipment exceptions and status notifications || 機器の異常と状況の通知" }
+access:
+  title: How access works || アクセスの流れ
+  steps:
+    - { title: "Explore || 知る", text: "Anyone can use this introduction and demonstration. || どなたでも、この紹介とデモをご覧いただけます。" }
+    - { title: "Inquire || 相談する", text: "Prospective customers submit an access or service inquiry. || ご利用を検討中のお客様は、相談フォームからご連絡ください。" }
+    - { title: "Review || 審査", text: "Os' LAB reviews the application. || オーズラボがお申し込み内容を審査します。" }
+    - { title: "Authorized access || 閲覧の許可", text: "Approved customers receive access to their own projects only. || 承認されたお客様に、ご自身のプロジェクトに限って閲覧を許可します。" }
+credit: The equipment drawings and motion in this demonstration are adapted from Autonomous Lab Instruments by Di Hu (MIT License). || このデモの機器の図と動きは、Di Hu氏の Autonomous Lab Instruments（MITライセンス）をもとに調整したものです。
+creditLink: License || ライセンス
+cta:
+  title: Request access to ZOOOO Cloud Lab || ZOOOO Cloud Labのご利用相談
+  text: Tell us what you want to test, and our team will review whether we can perform it. || 試したい内容をお知らせください。実施できるかどうかを担当チームが審査します。
+  link: Request access || ご利用を相談する

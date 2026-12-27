@@ -1,0 +1,48 @@
+meta:
+  title: ZOOOO Engine
+  description: ZOOOO Engine is the computational, analytical and intelligent infrastructure developed by Os' LAB and shared by all four divisions. || ZOOOO Engineは、オーズラボが開発し、四つの事業が共有する計算・分析・知能の基盤です。
+hero:
+  title: ZOOOO Engine
+  lead: The Core Intelligence Infrastructure of Os' LAB. || オーズラボの中核となるインテリジェンス基盤。
+  text: ZOOOO Engine integrates complex information, builds multidimensional representations of it, analyzes the relationships underneath, and supports intelligent scientific and operational workflows. || 複雑な情報を統合し、多次元の表現を構築し、その背後にある関係を解析する。ZOOOO Engineは、科学と運用の知的なワークフローを支えます。
+principle:
+  title: It learns state and mechanism from constraints. || 制約から、状態と機構を学ぶ。
+  text:
+    - ZOOOO is our core model foundation. It works from geometry, conservation and dynamics, not from correlation alone. || ZOOOOは当社の中核となるモデル基盤です。相関だけではなく、幾何、保存則、ダイナミクスに立脚します。
+    - When the structure of a system changes, the output of the model has to change with it. That is what makes a prediction worth testing in the laboratory or in the field. || システムの構造が変われば、モデルの出力も変わらなければなりません。だからこそ、その予測には、ラボや現場で検証する価値があります。
+layers:
+  title: How the engine is organized || エンジンの構成
+  items:
+    - title: Core || Core
+      text: Integration and state. Data is normalized, events are processed, and access is governed in one shared model. || 統合と状態。データの正規化、イベント処理、アクセス管理を、共通のモデルの上で行います。
+      bullets: ["Data integration and normalization || データ統合と正規化", "Event processing || イベント処理", "Ontology and access control || オントロジーとアクセス制御"]
+    - title: Simulation || Simulation
+      text: Dynamic system modeling and digital twins, used to ask what would happen before acting. || 動的システムのモデリングとデジタルツイン。実行する前に「もしそうしたら」を確かめます。
+      bullets: ["Counterfactual scenarios || 反実仮想シナリオ", "Stress tests || ストレステスト", "Intervention evaluation || 介入の評価"]
+    - title: Intelligence || Intelligence
+      text: Prediction and risk connected to decisions, with a record of how each decision was reached. || 予測とリスク評価を意思決定につなぎ、判断の経緯を記録に残します。
+      bullets: ["Forecasting || 予測", "Risk modeling || リスクモデリング", "Decision provenance || 判断根拠の追跡"]
+capabilities:
+  title: Core technological capabilities || 中核となる技術
+  items:
+    - { title: "Biological Data Integration || 生体データ統合", text: "Brings molecular, cellular and clinical-laboratory data into one consistent structure. || 分子、細胞、臨床検査のデータを、一貫した構造にまとめます。" }
+    - { title: "Computational Modeling || 計算モデリング", text: "Describes a system by its state, its transitions and its constraints. || 状態、遷移、制約によってシステムを記述します。" }
+    - { title: "Multidimensional State Representation || 多次元の状態表現", text: "Holds many measurements of one subject as a single evolving state. || 一つの対象に関する多数の測定値を、変化し続ける一つの状態として扱います。" }
+    - { title: "Molecular and Structural Analysis || 分子・構造解析", text: "Examines proteins, compounds and how they interact. || タンパク質と化合物、その相互作用を調べます。" }
+    - { title: "Intelligent Prediction || インテリジェント予測", text: "Produces forecasts that can be checked against measurement. || 実測と照合できる予測を導きます。" }
+    - { title: "Longitudinal Data Modeling || 縦断データモデリング", text: "Follows change over months and years, not single readings. || 単発の値ではなく、数か月から数年にわたる変化を追います。" }
+    - { title: "AI-Agent Orchestration || AIエージェントの統合運用", text: "Coordinates agents and tools within defined permissions. || 定めた権限の範囲で、エージェントとツールを連携させます。" }
+    - { title: "Digital Twin Integration || デジタルツイン連携", text: "Links a physical environment to its digital counterpart. || 物理環境とそのデジタル表現を結び付けます。" }
+    - { title: "Secure Data Processing || セキュアなデータ処理", text: "Keeps projects and people separated, and access controlled. || プロジェクトや個人ごとにデータを分離し、アクセスを制御します。" }
+    - { title: "Scientific and Operational Decision Support || 科学・運用の意思決定支援", text: "Presents options with the reasoning behind them. || 選択肢を、その根拠とともに示します。" }
+relations:
+  title: One foundation, four applications || 一つの基盤、四つの応用
+  items:
+    - { key: drug-discovery, text: "Molecular and biological intelligence || 分子と生体のインテリジェンス" }
+    - { key: cloud-lab, text: "Intelligent experimentation, integrated with physical execution || 知的な実験計画と、現実の実験実行との統合" }
+    - { key: security, text: "Intelligent protection of digital and physical infrastructure || デジタルと物理、双方のインフラの知的な保護" }
+    - { key: precision-health, text: "Personal biological intelligence and longitudinal modeling || 個人の生体インテリジェンスと縦断モデリング" }
+cta:
+  title: Discuss a technical question || 技術的なご相談
+  text: Tell us about the system you want to model and the data you have. || モデル化したい対象と、お持ちのデータについてお聞かせください。
+  link: Contact us || お問い合わせ

@@ -1,0 +1,47 @@
+meta:
+  title: Os' LAB — Uncharted. || オーズラボ | Os' LAB — Uncharted.
+  description: Os' LAB develops the ZOOOO Engine and applies it to drug discovery, remote biological experimentation, security and precision health. || オーズラボは独自の計算基盤「ZOOOO Engine」を開発し、創薬、遠隔生物実験、セキュリティ、プレシジョンヘルスに展開しています。
+hero:
+  brand: Os' LAB
+  slogan: Uncharted.
+  statement: Building intelligent infrastructure at the intersection of artificial intelligence, biological science, computational modeling, and physical-world systems. || 人工知能、生命科学、計算モデリング、そして現実世界のシステム。その交点に、知的基盤を築いています。
+  bandLabel: One engine, four divisions || 一つのエンジン、四つの事業
+engine:
+  title: One engine underneath everything we do. || すべての事業を支える、一つのエンジン。
+  lead: ZOOOO Engine is the technology we develop ourselves, and all four divisions run on it. || ZOOOO Engineは当社が自ら開発する技術基盤です。四つの事業は、すべてこの上で動いています。
+  text: It is not a chatbot or a standalone AI application. It is the underlying architecture that integrates data, models biological and physical systems, and supports scientific, analytical and operational decisions. || チャットボットでも、単体のAIアプリでもありません。データを統合し、生体や物理システムをモデル化し、科学・分析・運用の判断を支える、その土台となるアーキテクチャです。
+  matrixCaption: Where each capability is applied || 各機能を活用する事業
+  capability: Capability || 機能
+  applied: applied || 活用
+  link: About ZOOOO Engine || ZOOOO Engineについて
+  capabilities:
+    - { name: "Computational Modeling || 計算モデリング", text: "Systems described by state and mechanism || 状態と機構でシステムを記述", d: [1, 1, 1, 1] }
+    - { name: "Biological Intelligence || 生体インテリジェンス", text: "Molecules, cells and biomarkers || 分子、細胞、バイオマーカー", d: [1, 1, 0, 1] }
+    - { name: "Multidimensional Data Integration || 多次元データ統合", text: "Different sources in one representation || 異なるデータ源を一つの表現に", d: [1, 1, 1, 1] }
+    - { name: "Intelligent Prediction || インテリジェント予測", text: "Forecasts that can be tested || 検証できる予測", d: [1, 1, 1, 1] }
+    - { name: "Secure Data Infrastructure || セキュアなデータ基盤", text: "Controlled access and separation || アクセス制御とデータ分離", d: [1, 1, 1, 1] }
+    - { name: "Digital Twin Systems || デジタルツイン", text: "Physical environments, mirrored || 物理環境をデジタルに再現", d: [0, 1, 1, 0] }
+    - { name: "AI-Agent Integration || AIエージェント連携", text: "Agents working within set permissions || 定めた権限の中で働くエージェント", d: [1, 1, 1, 0] }
+divisions:
+  title: Four divisions, each with its own work. || 四つの事業、それぞれの役割。
+atlas:
+  title: Watch the experiment, not a progress bar. || 実験そのものを、画面の向こうに。
+  text: Instrument Atlas is the digital twin at the center of ZOOOO Cloud Lab. Approved customers will follow equipment, stages and events of their own experiments. A public demonstration is open now. || Instrument Atlasは、ZOOOO Cloud Labの中核となるデジタルツインです。承認を受けたお客様が、ご自身の実験の機器、工程、イベントを確認できるよう設計しています。現在、デモを公開しています。
+  link: Open the demonstration || デモを見る
+  alt: 3D demonstration of a laboratory workflow with a pipetting deck, robotic arm, incubator, centrifuge and plate reader || 分注装置、ロボットアーム、インキュベーター、遠心機、プレートリーダーを配置した実験工程の3Dデモ
+  caption: Demonstration with representative models. Not live data and not a list of our equipment. || 代表的なモデルを使ったデモです。リアルタイムのデータではなく、当社の保有機器を示すものでもありません。
+philosophy:
+  title: How we work. || 私たちの姿勢。
+  items:
+    - { title: "Scientific rigor || 科学的厳密さ", text: "We state what was simulated, what was measured and what is still unknown. || シミュレーションの結果、実測した事実、まだ分からないことを区別して示します。" }
+    - { title: "Computational intelligence || 計算知能", text: "We model from structure and constraints, not from correlation alone. || 相関だけに頼らず、構造と制約からモデルを組み立てます。" }
+    - { title: "Data integrity || データの完全性", text: "Results stay linked to the samples, protocols and versions behind them. || 結果を、もとになった試料、プロトコル、版と結び付けて管理します。" }
+    - { title: "Privacy and confidentiality || プライバシーと機密保持", text: "Research and personal data are used only for the purpose they were given for. || 研究データも個人データも、お預かりした目的にのみ使用します。" }
+    - { title: "Operational reliability || 運用の信頼性", text: "We commit to work only when people, equipment and materials are available. || 人員、機器、材料がそろう場合にのみ、業務をお引き受けします。" }
+    - { title: "Digital and physical, together || デジタルとフィジカルの統合", text: "Models guide experiments, and experiments correct the models. || モデルが実験を導き、実験がモデルを正します。" }
+news:
+  title: News || お知らせ
+cta:
+  title: Bring us a hard problem. || 難しい課題ほど、ご相談ください。
+  text: Research collaboration, business partnerships, and technology or product questions. || 共同研究、事業提携、技術や製品に関するご相談を承ります。
+  link: Contact us || お問い合わせ

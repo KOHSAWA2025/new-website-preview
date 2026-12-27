@@ -1,0 +1,57 @@
+# To add a product, copy one entry under "items", give it a new slug, and add its pictures to public/.
+meta:
+  title: Products || 製品
+  description: Software and platforms from Os' LAB, including Os' Note, a private encrypted notebook for iPhone. || オーズラボのソフトウェアとプラットフォーム。iPhone用の暗号化プライベートノート「Os' Note」をご紹介します。
+hero:
+  title: Products || 製品
+  lead: Software you can hold in your hand, built with the same discipline as our research systems. || 研究システムと同じ規律でつくる、手に取れるソフトウェア。
+labels:
+  overview: Product overview || 製品概要
+  functions: Core functions || 主な機能
+  technical: Technical features || 技術的特長
+  applications: Applications || 用途
+  limits: Good to know || ご確認ください
+  division: Relevant business division || 関連事業
+  view: View product || 製品を見る
+  privacy: Privacy policy || プライバシーポリシー
+  support: Help and support || ヘルプとサポート
+  inquiry: Ask about this product || この製品について問い合わせる
+items:
+  - slug: os-note
+    name: Os' Note
+    division: security
+    icon: /osnote/icon.png
+    tagline: A private notebook for passwords and the things you must not forget. || パスワードや、忘れてはいけないことのための、自分だけのノート。
+    platform: iPhone, iOS 17 or later || iPhone（iOS 17以降）
+    status: App Store release in preparation || App Storeでの公開を準備中
+    description: Os' Note keeps passwords, codes and private notes encrypted on your iPhone, with no account, ads or tracking. || Os' Noteは、パスワードや暗証番号、メモを暗号化してiPhoneの中に保管します。アカウント登録、広告、追跡はありません。
+    overview:
+      - Os' Note keeps important information encrypted on your iPhone. There is no account, no advertising and no tracking. || Os' Noteは、大切な情報を暗号化してiPhoneの中に保管します。アカウント登録も、広告も、追跡もありません。
+      - Your notes stay on your iPhone unless you share them or back them up yourself. || ご自身で共有やバックアップをしない限り、ノートはiPhoneの中だけにあります。
+    functions:
+      - { title: "Made for passwords || パスワードのために", text: "Fields for user names, passwords, PINs, recovery codes and free text, with a password generator. || ユーザー名、パスワード、暗証番号、リカバリーコード、自由なメモ。パスワードの自動生成もできます。" }
+      - { title: "Find and copy || 探してコピー", text: "Search, then copy in one tap. Copied values are removed after 60 seconds. || 検索してワンタップでコピー。コピーした内容は60秒後に消えます。" }
+      - { title: "Choose your lock || 選べるロック", text: "A 4-digit PIN, an 8-digit PIN or a pattern, with optional Face ID or Touch ID. || 4桁の数字、8桁の数字、パターンから選べます。Face IDやTouch IDも使えます。" }
+      - { title: "Write by voice || 声で書く", text: "Speech is turned into text on your iPhone. Audio is not saved or sent. || 音声はiPhoneの中で文字に変換します。音声の保存や送信は行いません。" }
+      - { title: "Share encrypted || 暗号化して共有", text: "Send selected notes as an encrypted file with its own password. || 選んだノートを、専用のパスワードを付けた暗号化ファイルで送れます。" }
+      - { title: "Back up and restore || バックアップと復元", text: "Save everything to one encrypted file and restore it later. || すべてのノートを1つの暗号化ファイルに保存し、あとで復元できます。" }
+    technical:
+      - { title: "Encryption || 暗号化", text: "Each record is sealed with AES-256-GCM. || 各記録をAES-256-GCMで暗号化" }
+      - { title: "Key derivation || 鍵の導出", text: "Argon2id, combined with a secret bound to the device || Argon2idと、端末に固有の秘密情報を組み合わせて導出" }
+      - { title: "Key protection || 鍵の保護", text: "iPhone Keychain and Secure Enclave || iPhoneのキーチェーンとSecure Enclave" }
+      - { title: "Secrets || 暗証番号", text: "Your PIN or pattern is never stored. || 暗証番号やパターンは保存しません" }
+      - { title: "Languages || 対応言語", text: "English, Japanese, Simplified and Traditional Chinese, Korean, French, German and Spanish || 日本語、英語、中国語（簡体字・繁体字）、韓国語、フランス語、ドイツ語、スペイン語" }
+    applications: ["Everyday passwords and PINs || 日常のパスワードと暗証番号", "Recovery codes for online accounts || オンラインアカウントのリカバリーコード", "Private notes that should not be in the cloud || クラウドに置きたくない個人的なメモ", "Passing a password to someone, encrypted || パスワードを暗号化して人に渡すとき"]
+    limits:
+      - If you forget your PIN or pattern, nobody can recover it, including us. Make an encrypted backup and keep its password safe. || 暗証番号やパターンを忘れた場合、当社を含め誰にも復元できません。暗号化バックアップを作成し、そのパスワードを大切に保管してください。
+      - The notebook is not part of iCloud or computer backups. Before moving to a new iPhone, make an encrypted backup. || ノートはiCloudやパソコンのバックアップに含まれません。機種変更の前に、暗号化バックアップを作成してください。
+      - Voice input depends on your device and language. || 音声入力は、機種と言語によって利用できない場合があります。
+    shots:
+      - { file: 1-notebook, alt: "Notebook list || ノート一覧" }
+      - { file: 2-note, alt: "A saved note || 保存したノート" }
+      - { file: 3-generator, alt: "Password generator || パスワードの自動生成" }
+      - { file: 4-share, alt: "Encrypted sharing || 暗号化して共有" }
+      - { file: 5-backup, alt: "Backup and restore || バックアップと復元" }
+      - { file: 6-unlock, alt: "Unlock screen || ロック解除画面" }
+    privacyPath: /osnote/en/privacy || /osnote/ja/privacy
+    supportPath: /osnote/en/support || /osnote/ja/support

@@ -1,0 +1,187 @@
+meta:
+  title: ZOOOO Cloud Lab
+  description: Remote biological experiments requested digitally, reviewed by scientists and performed in Osaka, Japan. Designed for Web, API and MCP workflows. || デジタルで依頼し、専門チームが審査し、大阪のラボで実施する遠隔生物実験サービス。Web、API、MCPでの利用を前提に設計しています。
+hero:
+  title: ZOOOO Cloud Lab
+  lead: Connecting AI-driven research with real-world biological experimentation. || AI主導の研究を、現実の生物実験へつなぐ。
+  primary: Request access || ご利用を相談する
+  secondary: See Instrument Atlas || Instrument Atlasを見る
+overview:
+  title: Global remote biological experiment services || 世界から利用できる遠隔生物実験サービス
+  text:
+    - Researchers, and the AI agents working for them, describe an experiment. Os' LAB reviews it, performs it in its laboratory in Osaka, Japan, and returns quality-controlled data with full documentation. || 研究者、そして研究者のもとで働くAIエージェントが、実験を記述します。オーズラボがそれを審査し、大阪のラボで実施し、品質管理を経たデータを記録とともにお返しします。
+    - This is more than laboratory outsourcing. ZOOOO Cloud Lab is designed as one digital-to-physical infrastructure, in which the request, the protocol, the execution record and the result stay connected. || 単なる実験の外部委託ではありません。ZOOOO Cloud Labは、依頼、プロトコル、実施記録、結果がつながり続ける、デジタルからフィジカルまで一貫した基盤として設計しています。
+  statusTitle: What you can use today || 現在ご利用いただける範囲
+  now:
+    label: Open now || 受付中
+    items: ["Service inquiries through this website || 本サイトからのご相談", "Technical and feasibility review by our team || 専門チームによる技術審査と実施可能性の評価", "Individual quotations || 個別のお見積もり", "Public demonstration of Instrument Atlas || Instrument Atlasの公開デモ"]
+  next:
+    label: In preparation || 準備中
+    items: ["Customer accounts and online ordering || お客様アカウントとオンライン発注", "Customer dashboard and online payment || お客様ダッシュボードとオンライン決済", "Web, API and MCP connections || Web・API・MCPによる接続", "Authorized access to live Instrument Atlas data || 承認済みのお客様によるInstrument Atlas実データの閲覧"]
+features:
+  title: What the infrastructure covers || 基盤が担うこと
+  groups:
+    - title: Request || 依頼
+      items:
+        - { title: "Global Remote Experimentation || 世界各地からの遠隔実験", text: "Work with the Osaka laboratory from anywhere || どこからでも大阪のラボを利用" }
+        - { title: "Web-Based Experiment Requests || Webからの実験依頼", text: "Structured requests that scientists can review || 専門家が審査しやすい構造化された依頼" }
+        - { title: "Standard Experimental Protocols || 標準実験プロトコル", text: "Established procedures, validated internally || 社内で検証した確立済みの手順" }
+        - { title: "Custom Experimental Protocol Review || カスタムプロトコルの審査", text: "Your own protocol, assessed for feasibility || お客様のプロトコルの実施可能性を評価" }
+    - title: Connect || 接続
+      items:
+        - { title: "AI-Agent-Compatible Workflows || AIエージェント対応ワークフロー", text: "Requests that software can write and read || ソフトウェアが読み書きできる依頼形式" }
+        - { title: "API Integration || API連携", text: "Cloud Lab inside your own systems || 自社システムからCloud Labを利用" }
+        - { title: "MCP Integration || MCP連携", text: "Laboratory access as a tool for AI agents || AIエージェントのツールとしてラボを利用" }
+        - { title: "Closed-Loop Experimentation || 閉ループ実験", text: "Each result informs the next design || 結果を次の実験設計へ反映" }
+    - title: Execute || 実施
+      items:
+        - { title: "Laboratory Resource Management || ラボ資源の管理", text: "People, instruments and materials scheduled together || 人員、機器、材料をまとめて計画" }
+        - { title: "Digital Twin Laboratory Visualization || ラボのデジタルツイン可視化", text: "The laboratory as a connected environment || ラボを一つのつながった環境として表示" }
+        - { title: "Instrument Atlas", text: "Equipment, stages and events in one view || 機器、工程、イベントを一画面に" }
+        - { title: "Experimental Event Tracking || 実験イベントの追跡", text: "A record of what happened, and when || 何が、いつ起きたかの記録" }
+    - title: Deliver || 納品
+      items:
+        - { title: "Quality Control || 品質管理", text: "Checks before any result is released || 結果をお渡しする前の確認" }
+        - { title: "Structured Data Delivery || 構造化データの納品", text: "Files that are ready for analysis || そのまま解析に使えるファイル" }
+atlas:
+  title: Instrument Atlas
+  text: A digital twin of the laboratory. It is designed to show approved customers where their experiment stands, which equipment is involved and what has been recorded. || ラボのデジタルツインです。承認を受けたお客様が、実験の現在地、使用中の機器、記録された内容を確認できるよう設計しています。
+  link: Open the demonstration || デモを見る
+loop:
+  title: The closed loop || 閉ループ
+  text: ZOOOO Cloud Lab is designed so that an AI agent can propose an experiment, a real laboratory can perform it, and the result can shape the next proposal. People approve every step that matters. || AIエージェントが実験を提案し、現実のラボが実施し、その結果が次の提案を形づくる。ZOOOO Cloud Labはこの循環のために設計しています。重要な段階は、必ず人が承認します。
+  digital: Digital || デジタル
+  physical: Physical || フィジカル
+  human: Human approval || 人による承認
+  steps:
+    - { side: digital, title: "Hypothesis and design || 仮説と設計", text: "An AI agent forms a scientific hypothesis and designs an experiment. || AIエージェントが科学的仮説を立て、実験を設計します。" }
+    - { side: digital, title: "Request || 依頼", text: "ZOOOO Cloud Lab receives the request. || ZOOOO Cloud Labが依頼を受け付けます。" }
+    - { side: digital, title: "Preliminary analysis || 予備解析", text: "ZOOOO Engine performs preliminary checks. || ZOOOO Engineが予備的な確認を行います。" }
+    - { side: human, title: "Review and approval || 審査と承認", text: "Os' LAB reviews and approves the experiment. || オーズラボが実験を審査し、承認します。" }
+    - { side: physical, title: "Real experiment || 実際の実験", text: "The Osaka laboratory performs the experiment. || 大阪のラボが実験を実施します。" }
+    - { side: physical, title: "Recorded execution || 実施の記録", text: "Instrument Atlas records the process. || Instrument Atlasが過程を記録します。" }
+    - { side: physical, title: "Quality control || 品質管理", text: "The data undergoes quality control. || データの品質を確認します。" }
+    - { side: digital, title: "Delivery || 納品", text: "Results arrive by platform, API or MCP. || プラットフォーム、API、MCPで結果を届けます。" }
+    - { side: digital, title: "Next experiment || 次の実験", text: "The agent analyzes the results and proposes what to test next. || エージェントが結果を解析し、次に試すべきことを提案します。" }
+sop:
+  title: From first request to final data || 最初の依頼から、最終データまで
+  text: The complete operating procedure in thirteen stages. Stages or parts marked “In preparation” depend on customer systems that are not yet open. Until then, our team handles requests individually. || 全13段階の運用手順です。「準備中」と記した段階や項目は、まだ公開していないお客様向けシステムを前提としています。公開までは、担当チームが個別に対応します。
+  phases:
+    - title: Agree on the experiment || 実験を決める
+      stages:
+        - title: Registration & Service Discovery || 登録とサービスの検索
+          planned: true
+          summary: Explore the experiments that are open for commercial requests. || 受託可能な実験サービスを確認します。
+          note: Only experiments that Os' LAB can perform, has validated internally and has formally opened are listed as available. || オーズラボが実施でき、社内で検証を終え、正式に受付を開始した実験のみを、提供中のサービスとして掲載します。
+          groups:
+            - { title: "Each service describes || 各サービスの記載内容", items: ["Experiment Category || 実験カテゴリー", "Scientific Objective || 科学的目的", "Available Protocols || 利用できるプロトコル", "Required Materials || 必要な材料", "Experimental Parameters || 実験パラメーター", "Expected Outputs || 想定される成果物", "Estimated Turnaround Time || 所要期間の目安", "Pricing or Quotation Method || 価格または見積方法", "Service Availability || 提供状況"] }
+        - title: Experiment Request Submission || 実験依頼の提出
+          summary: Describe the project, the design, the samples and the output you need. || プロジェクト、実験設計、試料、必要な成果物を記述します。
+          groups:
+            - { title: "Project information || プロジェクト情報", items: ["Project Name || プロジェクト名", "Organization || 所属組織", "Research Objective || 研究目的", "Scientific Background || 科学的背景", "Expected Results || 期待する結果", "Project Priority || 優先度"] }
+            - { title: "Experiment design || 実験設計", items: ["Experiment Type || 実験の種類", "Experimental Model || 実験モデル", "Experimental Groups || 実験群", "Control Groups || 対照群", "Sample Quantity || 試料数", "Experimental Conditions || 実験条件", "Treatment Duration || 処理時間", "Concentration Gradients || 濃度勾配", "Measurement Indicators || 測定指標", "Data Output Requirements || データ出力の要件"] }
+            - { title: "Submission methods || 提出方法", items: ["Standard Protocol: an established, validated ZOOOO protocol || 標準プロトコル：検証済みのZOOOOプロトコルを選択", "Custom Protocol: your own protocol (PDF, Excel or CSV) for feasibility review || カスタムプロトコル：お客様のプロトコル（PDF、Excel、CSV）の実施可能性を審査"] }
+            - { title: "Samples and materials || 試料と材料", items: ["Sample Type || 試料の種類", "Sample Quantity || 試料の数量", "Sample Origin || 試料の由来", "Storage Conditions || 保存条件", "Shipping Requirements || 輸送要件", "Biosafety Information || バイオセーフティ情報"] }
+            - { title: "Output configuration || 出力の指定", items: ["Raw Experimental Data || 生データ", "Processed Data || 処理済みデータ", "Microscopy Images || 顕微鏡画像", "Quantitative Measurements || 定量測定値", "Quality Control Metrics || 品質管理指標", "Experimental Reports || 実験報告書", JSON, CSV] }
+          note: Special biological materials, ethical approvals, material transfer agreements and international transport are reviewed before acceptance. || 特殊な生物材料、倫理審査、試料提供契約（MTA）、国際輸送については、受け入れ前に必要な審査を行います。
+        - title: Technical Review & Feasibility Assessment || 技術審査と実施可能性の評価
+          summary: Automated preliminary checks, followed by review by our scientific and operational team. || 自動の予備確認に続き、科学・運用の担当チームが審査します。
+          groups:
+            - { title: "Preliminary checks by ZOOOO Engine || ZOOOO Engineによる予備確認", planned: true, items: ["Submission completeness || 記載内容の充足", "Service scope || サービス範囲", "Equipment availability || 機器の空き状況", "Protocol completeness || プロトコルの完全性", "Sample information || 試料情報", "Parameter conflicts || パラメーターの矛盾", "Basic biosafety requirements || 基本的なバイオセーフティ要件"] }
+            - { title: "Review by our team || 担当チームによる審査", items: ["The research objective is clear || 研究目的が明確である", "The experimental design is reasonable || 実験設計が妥当である", "The conditions are feasible || 条件が実施可能である", "Materials and personnel can be arranged || 材料と人員を手配できる", "Relevant risks have been assessed || 関連するリスクを評価している"] }
+            - { title: "Possible outcomes || 審査結果", items: ["Approved || 承認", "Pending Information || 情報待ち", "Modification Required || 修正が必要", "Under Review || 審査中", "Rejected || 不承認"] }
+          note: Each request is designed to carry a unique Experiment ID. We may ask for more information or a modified protocol, and any change to the protocol needs your confirmation. Only approved requests move on to quotation and scheduling. || 各依頼には固有の実験IDを付与する設計です。追加情報やプロトコルの修正をお願いすることがあり、プロトコルの変更にはお客様の確認が必要です。承認された依頼のみ、見積もりと日程調整に進みます。
+        - title: Quotation & Scheduling || 見積もりと日程調整
+          summary: A formal, individual quotation with a realistic schedule. || 正式な個別見積もりと、実現可能な日程をご提示します。
+          groups:
+            - { title: "What the price depends on || 価格の算定要素", items: ["Experiment Type || 実験の種類", "Experimental Complexity || 実験の複雑さ", "Sample Quantity || 試料数", "Reagents and Consumables || 試薬と消耗品", "Equipment Usage || 機器の使用", "Personnel Requirements || 必要な人員", "Data Analysis Requirements || データ解析の要件", "Special Handling Requirements || 特別な取り扱い"] }
+            - { title: "What the quotation states || 見積書の記載内容", items: ["Experiment ID || 実験ID", "Scope of Work || 業務範囲", "Approved Experimental Protocol || 承認済み実験プロトコル", "Deliverables || 納品物", "Total Cost || 総額", "Estimated Start Date || 開始予定日", "Estimated Completion Date || 完了予定日", "Payment Terms || 支払条件"] }
+          note: We do not accept bookings that we cannot accommodate. When resources are fully occupied, we tell you the next available period or offer a waitlist where applicable. || 対応できないご予約はお受けしません。資源に空きがない場合は、次に利用できる時期をお知らせするか、可能な場合は順番待ちをご案内します。
+        - title: Order Confirmation & Payment || 発注の確定とお支払い
+          summary: You approve the terms, and laboratory resources are reserved. || 条件をご承認いただき、ラボの資源を確保します。
+          groups:
+            - { title: "You review and approve || ご確認・ご承認いただく内容", items: ["Quotation || 見積もり", "Experimental Protocol || 実験プロトコル", "Deliverables || 納品物", "Scheduling || 日程", "Service Agreement || サービス契約"] }
+          note: After payment, or an approved corporate settlement arrangement, the order is confirmed and resources are reserved. Online payment is in preparation. || お支払い、または承認された法人決済の手続き後に発注が確定し、資源を確保します。オンライン決済は準備中です。
+    - title: Perform the experiment || 実験を行う
+      stages:
+        - title: Experimental Preparation & Sample Management || 実験準備と試料管理
+          summary: Materials are prepared, and samples are checked on arrival in Osaka. || 材料を準備し、大阪に届いた試料を確認します。
+          groups:
+            - { title: "We prepare || 当社が準備するもの", items: ["Biological Samples || 生体試料", "Cell Lines || 細胞株", "Reagents || 試薬", "Consumables || 消耗品", "Experimental Equipment || 実験機器"] }
+            - { title: "Sample Submission Instructions || 試料送付のご案内", items: ["Receiving information || 受取先", "Packaging || 梱包", "Shipping temperature || 輸送温度", "Sample identification || 試料の識別", "Expected delivery || 到着予定"] }
+            - { title: "On receipt in Osaka || 大阪での受け入れ時", items: ["Package Inspection || 荷物の検査", "Sample Quantity Verification || 試料数の確認", "Packaging Integrity Check || 梱包状態の確認", "Transportation Condition Verification || 輸送条件の確認", "Preliminary Sample Quality Check || 試料品質の予備確認", "Internal Sample ID Assignment || 社内試料IDの付与", "Receipt Time and Responsible Personnel Record || 受領時刻と担当者の記録", "Storage Condition and Location Record || 保存条件と保管場所の記録"] }
+          note: Samples that fail acceptance are identified separately and reported to you. Related work is paused until the issue is resolved. || 受け入れ基準を満たさない試料は区別して保管し、ご報告します。問題が解決するまで、関連する作業を停止します。
+        - title: Wet Lab Execution || ウェットラボでの実施
+          summary: Our personnel perform the approved protocol, with an independent record for every task. || 承認済みのプロトコルを当社の担当者が実施し、作業ごとに独立した記録を残します。
+          groups:
+            - { title: "Traceable records || 追跡可能な記録", items: ["Experiment ID || 実験ID", "Protocol Version || プロトコルの版", "Operator ID || 作業者ID", "Instrument ID || 機器ID", "Start Time || 開始時刻", "Sample ID || 試料ID", "Reagent Batch || 試薬ロット", "Experimental Conditions || 実験条件"] }
+        - title: Instrument Atlas Monitoring || Instrument Atlasでの確認
+          planned: true
+          summary: Authorized customers follow their own experiment in the laboratory digital twin. || 承認済みのお客様が、ラボのデジタルツインでご自身の実験を確認します。
+          groups:
+            - { title: "Laboratory || ラボ", items: ["Laboratory Space Visualization || ラボ空間の可視化", "Equipment Locations || 機器の配置", "Equipment Operating Status || 機器の稼働状況", "Equipment Exceptions || 機器の異常"] }
+            - { title: "Experiment || 実験", items: ["Current Experimental Stage || 現在の工程", "Execution Progress || 進捗", "Completed Experimental Steps || 完了した手順", "Ongoing Experimental Steps || 実施中の手順", "Pending Experimental Steps || 未実施の手順", "Key Experimental Parameters || 主要パラメーター"] }
+            - { title: "Record || 記録", items: ["Experimental Event History || 実験イベントの履歴", "Status Notifications || 状況の通知"] }
+          note: Where technically available, Atlas will connect to laboratory equipment, task management and data acquisition systems. Verified instrument data will always be distinguished from estimated or demonstration data. || 技術的に可能な範囲で、実験機器、タスク管理、データ収集の各システムと接続します。検証済みの機器データは、推定値やデモ用データと常に区別して表示します。
+        - title: Deviation & Exception Management || 逸脱と異常の管理
+          summary: Every deviation is recorded, assessed and, where relevant, discussed with you. || すべての逸脱を記録し、影響を評価し、必要に応じてご相談します。
+          groups:
+            - { title: "What is managed || 管理の対象", items: ["Equipment Failure || 機器の故障", "Sample Abnormalities || 試料の異常", "Reagent Problems || 試薬の問題", "Environmental Abnormalities || 環境の異常", "Protocol Deviations || プロトコルからの逸脱", "Data Collection Failures || データ収集の失敗"] }
+            - { title: "Each record contains || 記録の内容", items: ["Identifier || 識別番号", "Time || 発生時刻", "Affected equipment or samples || 影響を受けた機器・試料", "Description || 内容", "Potential impact || 想定される影響", "Initial response || 初期対応"] }
+            - { title: "Corrective actions may include || 是正措置の例", items: ["Equipment repair || 機器の修理", "Sample isolation || 試料の隔離", "Reagent replacement || 試薬の交換", "Data recollection || データの再取得", "Repetition of experimental steps || 手順の再実施", "Order termination || 受託の中止"] }
+          note: The team assesses the effect on progress, sample integrity and results. Changes to approved protocols, parameters, sample usage or deliverables need your confirmation where applicable. Records and outcomes are preserved, with root-cause analysis and CAPA where necessary. || 進捗、試料の完全性、結果への影響を担当チームが評価します。承認済みのプロトコル、パラメーター、試料の使用、納品物を変更する場合は、必要に応じてお客様の確認をいただきます。記録と結果は保存し、必要な場合は根本原因分析とCAPA（是正・予防措置）を行います。
+    - title: Deliver and continue || 届けて、次へつなぐ
+      stages:
+        - title: Quality Control & Validation || 品質管理と検証
+          summary: Data that fails quality control is never delivered as a normal qualified result. || 品質管理で不合格となったデータを、通常の合格結果として納品することはありません。
+          groups:
+            - { title: "What is checked || 確認項目", items: ["Data Completeness || データの完全性", "Sample Identity || 試料の同一性", "Sample-to-Data Correspondence || 試料とデータの対応", "Experimental Controls || 実験の対照", "Instrument Calibration Records || 機器の校正記録", "Data Format || データ形式", "Experimental Reproducibility || 実験の再現性", "Protocol Deviation Impact || 逸脱の影響"] }
+            - { title: "Outcomes || 判定", items: ["QC Passed || 合格", "QC Passed with Notes || 注記付き合格", "QC Review Required || 要再確認", "QC Failed || 不合格"] }
+          note: Outcome and execution are judged separately. A result that differs from your scientific expectation does not by itself mean that the experiment was performed incorrectly. || 実験の結果と、実施の品質は、分けて評価します。結果が科学的な期待と異なっていても、それだけで実験が誤って行われたことにはなりません。
+        - title: Data Delivery & Reporting || データの納品と報告
+          summary: One delivery package with data, documentation and, where purchased, scientific analysis. || データ、記録、ご契約に応じた科学的解析を、一つの納品パッケージにまとめます。
+          groups:
+            - { title: "Experimental data || 実験データ", items: ["Raw Data || 生データ", "Processed Data || 処理済みデータ", "Microscopy Images || 顕微鏡画像", "Quantitative Measurements || 定量測定値"] }
+            - { title: "Documentation || 記録", items: ["Final Protocol || 最終プロトコル", "Experimental Execution Log || 実施記録", "Sample Information || 試料情報", "Instrument Records || 機器の記録", "Deviation Records || 逸脱の記録", "QC Report || 品質管理報告書"] }
+            - { title: "Scientific analysis, by purchased service || 科学的解析（ご契約内容による）", items: ["Statistical Analysis || 統計解析", "Experimental Group Comparisons || 実験群の比較", "Data Visualization || データの可視化", "Scientific Interpretation || 科学的解釈", "Scientific Analysis Reports || 科学解析報告書"] }
+            - { title: "Formats || 形式", items: [CSV, JSON, HDF5, TIFF, PDF, "Original instrument output || 機器の元出力ファイル"] }
+          note: Every deliverable is designed to carry its version, generation time and order identifier. After delivery, the order, protocol, records, QC results, files and delivery records are archived. Access through a customer dashboard is in preparation. || すべての納品物に、版、生成日時、発注の識別番号を付ける設計です。納品後は、発注、プロトコル、実施記録、品質管理の結果、データファイル、納品記録を保管します。お客様ダッシュボードからの閲覧は準備中です。
+        - title: AI Agent Integration || AIエージェントとの連携
+          planned: true
+          summary: External AI agents work with the laboratory through API and MCP. || 外部のAIエージェントが、APIとMCPを通じてラボを利用します。
+          groups:
+            - { title: "Access || アクセス", items: ["Authentication and Authorization || 認証と認可", "API Key Management || APIキーの管理", "OAuth Integration || OAuth連携"] }
+            - { title: "Plan and request || 計画と依頼", items: ["Service Catalog Queries || サービス一覧の照会", "Protocol Retrieval || プロトコルの取得", "Resource Availability Queries || 資源の空き状況の照会", "Experiment Request Submission || 実験依頼の提出"] }
+            - { title: "Follow and receive || 確認と受領", items: ["Order Status Queries || 発注状況の照会", "Execution Event Retrieval || 実施イベントの取得", "QC Status Retrieval || 品質管理状況の取得", "Data References || データの参照", "Experimental Report Retrieval || 実験報告書の取得"] }
+            - { title: "Always requires human approval || 必ず人の承認を要する操作", items: ["Order confirmation || 発注の確定", "Payment || 支払い", "Sample processing || 試料の処理", "Experiment initiation || 実験の開始", "Experimental protocol changes || プロトコルの変更"] }
+          note: Approval for sensitive or irreversible actions follows the permissions of each account. || 重要な操作や取り消せない操作の承認は、各アカウントの権限に従います。
+        - title: Post-Experiment Services || 実験後のサポート
+          summary: Questions answered, experiments repeated and long-term programs continued. || ご質問への回答、追加実験、長期的な研究の継続を支援します。
+          groups:
+            - { title: "Support || サポート", items: ["Customer Support || お客様サポート", "Data Clarification || データに関する説明", "Report Interpretation || 報告書の解釈", "QC Questions || 品質管理に関するご質問", "Additional Data Requests || 追加データのご依頼"] }
+            - { title: "Continue || 継続", items: ["Repeat Experiments || 再実験", "Long-Term Research Projects || 長期研究プロジェクト", "Enterprise Collaboration || 企業との協業", "Continuous API / MCP Integration || API・MCPの継続的な連携"] }
+          note: Repeat experiments are planned to reuse earlier protocols, models, parameters, data references and delivery requirements, subject to technical review and scheduling. || 再実験では、過去のプロトコル、モデル、パラメーター、データ参照、納品要件を、技術審査と日程調整を経て再利用できるようにする予定です。
+catalog:
+  # Add a service only after it is internally validated and formally open for commercial requests.
+  # Example:
+  #  - category: ... || ...
+  #    objective: ...   protocols: ...   materials: ...   parameters: ...
+  #    outputs: ...     turnaround: ...  pricing: ...     availability: ...
+  title: Service catalog || サービス一覧
+  empty: We publish a service here only after it has been validated internally and formally opened. For current capabilities, please describe your experiment in an inquiry. || 社内での検証を終え、正式に受付を開始したサービスのみを、ここに掲載します。現在対応できる内容については、実験の概要を添えてご相談ください。
+  labels: { objective: "Scientific objective || 科学的目的", protocols: "Protocols || プロトコル", materials: "Required materials || 必要な材料", parameters: "Parameters || パラメーター", outputs: "Expected outputs || 想定される成果物", turnaround: "Estimated turnaround || 所要期間の目安", pricing: "Pricing || 価格", availability: "Availability || 提供状況" }
+  items: []
+pricing:
+  title: Pricing is individual || 価格は個別にお見積もりします
+  text: Experiments differ too much for one price list to be honest. Every inquiry is reviewed and quoted on its own. || 実験の内容は一件ごとに大きく異なるため、一律の価格表は設けていません。ご相談ごとに審査し、お見積もりします。
+  steps:
+    - Submit an experimental service inquiry. || 実験サービスについてご相談いただきます。
+    - Os' LAB reviews the request. || オーズラボが内容を確認します。
+    - Technical feasibility is assessed. || 技術的な実施可能性を評価します。
+    - An individual quotation is prepared. || 個別の見積書を作成します。
+    - You receive the formal quotation and decide whether to proceed. || 正式な見積書をお受け取りのうえ、ご依頼されるかどうかをご判断いただきます。
+  note: Receiving a quotation creates no obligation to purchase. The quotation states the scope, deliverables, price and estimated schedule. || お見積もり後の発注義務はありません。見積書には、業務範囲、納品物、価格、予定日程を明記します。
+cta:
+  title: Request access to ZOOOO Cloud Lab || ZOOOO Cloud Labのご利用相談
+  text: Connect your research workflow with real-world biological experimentation through Os' LAB. || オーズラボを通じて、研究ワークフローを現実の生物実験へつなげてください。
+  link: Request access || ご利用を相談する

@@ -1,43 +1,47 @@
-# Os' Lab — Decision Intelligence Platform
+# Os' LAB official website
 
-Minimalist, Palantir-style marketing site scaffold (React + TS + Vite + Tailwind).
+Next.js website in English (`/en`) and Japanese (`/ja`). Requires Node.js 20.9 or later.
 
-## Run locally
+## Run it locally
 
-```bash
+```sh
 npm install
-npm run dev
+cp .env.example .env.local
+npm run dev          # http://localhost:3000
 ```
 
-Vite will print the local URL (default: http://127.0.0.1:5173).
+With `MAIL_PROVIDER=outbox`, submitted forms send nothing. The emails are written to `.outbox/` as HTML and text files.
 
-## Structure
+## Edit the content
 
-Pages (routing):
+All texts are in `content/*.yaml`, written as `English || 日本語`. Put a value in quotes if it contains a comma, colon or `#`.
 
-- `/` Home
-- `/platform` Platform
-- `/capabilities` Capabilities
-- `/systems` Systems
-- `/technology` Technology
-- `/use-cases` Use Cases
-- `/about` About
+| File | Contents |
+| --- | --- |
+| `pricing.yaml` | Membership prices (excluding tax), application fee, consumption tax rate and exchange rate. The only place to change them |
+| `company.yaml` | Company information, carried over from the previous website |
+| `cloud-lab.yaml` | Cloud Lab page, 13-stage procedure, service list |
+| `precision-health.yaml` | Precision Health, 10-stage procedure, tiers, refund policy |
+| `products.yaml` | Products. Add an entry to `items` and its page is created |
+| `forms.yaml` | Form labels, confirmation messages and emails |
+| `legal.yaml` | Privacy policy, legal notices, commercial transactions disclosure |
+| `site.yaml` | Navigation, footer, address, division names |
 
-## i18n (EN/JP)
+`npm run check` finds missing translations and broken YAML. It also runs before every build.
 
-- Default: **English**
-- Toggle: **EN / JP** in the top navigation
-- Dictionary-based copy lives here:
+The Os' Note legal pages under `/osnote/` are linked from the App Store. Their addresses must not change. Their texts are in `src/osnote/copy.ts`.
 
-`src/content/site.ts`
+## Check before publishing
 
-The i18n provider is here:
+```sh
+npm run typecheck
+npm test
+npm run build && npm start
+node scripts/audit.mjs http://localhost:3000   # every page, four widths, all links; needs Google Chrome
+```
 
-`src/i18n/I18nProvider.tsx`
+## Publish on Vercel
 
-## Components
+Set these under Settings > Environment Variables: `MAIL_PROVIDER=smtp`, `INQUIRY_TO`, `MAIL_FROM`, `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`. Until they are set, the forms show an error and accept nothing.
 
-- `src/components/TopNav.tsx` (nav + language toggle)
-- `src/components/PageShell.tsx` (layout)
-- `src/components/Reveal.tsx` (subtle scroll fade-in)
-
+Structure and future integrations: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).

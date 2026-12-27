@@ -1,0 +1,14 @@
+meta:
+  title: Contact || お問い合わせ
+  description: General, research, partnership, technology and media inquiries to Os' LAB. || オーズラボへの一般のお問い合わせ、共同研究、事業提携、技術・製品、報道に関するご連絡はこちらから。
+hero:
+  title: Contact || お問い合わせ
+  lead: Choose a subject so that your message reaches the right people. || 担当者に確実に届くよう、内容をお選びください。
+direct: Contact details || 連絡先
+phoneLabel: Phone || 電話
+emailLabel: Email || メール
+addressLabel: Address || 所在地
+separate:
+  title: Two services have their own application || 専用の申し込み窓口がある事業
+  cloudLab: { title: "ZOOOO Cloud Lab", text: "Experimental service and Instrument Atlas access || 実験サービス、Instrument Atlasの利用相談", link: "Request access || ご利用を相談する" }
+  membership: { title: "Precision Health & Longevity || プレシジョンヘルス・ロンジェビティ", text: "Private membership || プライベートメンバーシップ", link: "Apply || 申し込む" }
