@@ -325,7 +325,7 @@ export const osnoteCopy: Record<OsNoteLocale, OsNoteCopy> = {
     "help": [
       {
         "title": "忘記了 PIN 碼或圖形",
-        "body": "包括我們在內，任何人都無法找回。如果你有加密備份，請在鎖定畫面點一下「忘記了嗎？」，清除筆記本，重新設定後還原備份。"
+        "body": "包括我們在內，任何人都無法找回。如果你有加密備份，請在鎖定畫面點一下「忘記了嗎？」，清除筆記本，重新設定後回復備份。"
       },
       {
         "title": "更換到新 iPhone",
@@ -449,7 +449,7 @@ export const osnoteCopy: Record<OsNoteLocale, OsNoteCopy> = {
       },
       {
         "title": "Code, schéma et clés",
-        "body": "Votre code ou votre schéma n’est jamais enregistré. Les clés nécessaires pour ouvrir le carnet sont protégées par le trousseau et la Secure Enclave de l’iPhone et restent sur cet iPhone. En cas d’oubli, nous ne pouvons pas les récupérer."
+        "body": "Votre code ou votre schéma n’est jamais enregistré. Les clés nécessaires pour ouvrir le carnet sont protégées par le trousseau et la Secure Enclave de l’iPhone et restent sur cet iPhone. Si vous oubliez votre code ou votre schéma, nous ne pouvons pas le récupérer."
       },
       {
         "title": "Face ID et Touch ID",
@@ -657,7 +657,7 @@ export const osnoteCopy: Record<OsNoteLocale, OsNoteCopy> = {
     "help": [
       {
         "title": "He olvidado el PIN o el patrón",
-        "body": "Nadie puede recuperarlo, tampoco nosotros. Si tienes una copia cifrada, toca «¿La has olvidado?» en la pantalla de bloqueo de la app, borra el cuaderno, configúralo de nuevo y restaura la copia."
+        "body": "Nadie puede recuperarlo, tampoco nosotros. Si tienes una copia cifrada, toca «¿Se te ha olvidado?» en la pantalla de bloqueo de la app, borra el cuaderno, configúralo de nuevo y restaura la copia."
       },
       {
         "title": "Cambiar de iPhone",
