@@ -1,3 +1,4 @@
+import { icons } from '@/lib/icons'
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
 import '@/globals.css'
@@ -12,7 +13,7 @@ export const generateStaticParams = () => locales.map((locale) => ({ locale }))
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const s = site(await getLocale(params))
-  return { metadataBase: new URL(SITE_URL), title: { template: `%s | ${s.brand}`, default: s.brand }, description: s.meta.description, icons: { icon: '/favicon.svg', apple: '/apple-touch-icon.png' } }
+  return { metadataBase: new URL(SITE_URL), title: { template: `%s | ${s.brand}`, default: s.brand }, description: s.meta.description, icons }
 }
 
 export default async function Layout({ children, params }: Props) {
