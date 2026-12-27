@@ -17,7 +17,7 @@ export const osnoteContact = {
   "email": "oslab-notify@oslab.co.jp",
   "phone": "+81 6-7777-3966",
   "address": "Twin Towers South 17F, 1-13-1 Umeda, Kita-ku, Osaka, Japan",
-  "provider": "Os' Lab Co., Ltd. (オーズラボ株式会社)"
+  "provider": "OZ LABO K.K. (オーズラボ株式会社)"
 }
 
 export const osnoteCopy: Record<OsNoteLocale, OsNoteCopy> = {
@@ -25,7 +25,7 @@ export const osnoteCopy: Record<OsNoteLocale, OsNoteCopy> = {
     "name": "English",
     "privacyTitle": "Privacy Policy",
     "supportTitle": "Help and Contact",
-    "effective": "Effective: 2026-12-27. Provider: Os' Lab Co., Ltd. (オーズラボ株式会社). Contact: oslab-notify@oslab.co.jp",
+    "effective": "Effective: 2026-12-27. Provider: OZ LABO K.K. (オーズラボ株式会社). Contact: oslab-notify@oslab.co.jp",
     "intro": "Os‘Note (“the app”) does not collect personal data. We, the provider, cannot see your notes, your voice or how you use the app.",
     "policy": [
       {
@@ -108,7 +108,7 @@ export const osnoteCopy: Record<OsNoteLocale, OsNoteCopy> = {
     "name": "日本語",
     "privacyTitle": "プライバシーポリシー",
     "supportTitle": "ヘルプとお問い合わせ",
-    "effective": "施行日：2026-12-27　提供者：オーズラボ株式会社　連絡先：oslab-notify@oslab.co.jp",
+    "effective": "施行日：2026-12-27　提供者：OZ LABO K.K.（オーズラボ株式会社）　連絡先：oslab-notify@oslab.co.jp",
     "intro": "Os‘Note（以下「本アプリ」）は、個人情報を収集しません。提供者が、お客様のノート、音声、利用状況を見ることはできません。",
     "policy": [
       {
@@ -191,7 +191,7 @@ export const osnoteCopy: Record<OsNoteLocale, OsNoteCopy> = {
     "name": "简体中文",
     "privacyTitle": "隐私政策",
     "supportTitle": "帮助与联系",
-    "effective": "生效日期：2026-12-27　提供者：Os' Lab Co., Ltd. (オーズラボ株式会社)　联系方式：oslab-notify@oslab.co.jp",
+    "effective": "生效日期：2026-12-27　提供者：OZ LABO K.K. (オーズラボ株式会社)　联系方式：oslab-notify@oslab.co.jp",
     "intro": "Os‘Note（以下称“本 App”）不收集个人数据。提供者无法看到你的笔记、语音或使用情况。",
     "policy": [
       {
@@ -274,7 +274,7 @@ export const osnoteCopy: Record<OsNoteLocale, OsNoteCopy> = {
     "name": "繁體中文",
     "privacyTitle": "隱私權政策",
     "supportTitle": "說明與聯絡",
-    "effective": "生效日期：2026-12-27　提供者：Os' Lab Co., Ltd. (オーズラボ株式会社)　聯絡方式：oslab-notify@oslab.co.jp",
+    "effective": "生效日期：2026-12-27　提供者：OZ LABO K.K. (オーズラボ株式会社)　聯絡方式：oslab-notify@oslab.co.jp",
     "intro": "Os‘Note（以下稱「本 App」）不收集個人資料。提供者無法看到你的筆記、語音或使用情況。",
     "policy": [
       {
@@ -357,7 +357,7 @@ export const osnoteCopy: Record<OsNoteLocale, OsNoteCopy> = {
     "name": "한국어",
     "privacyTitle": "개인정보 처리방침",
     "supportTitle": "도움말 및 문의",
-    "effective": "시행일: 2026-12-27 · 제공자: Os' Lab Co., Ltd. (オーズラボ株式会社) · 연락처: oslab-notify@oslab.co.jp",
+    "effective": "시행일: 2026-12-27 · 제공자: OZ LABO K.K. (オーズラボ株式会社) · 연락처: oslab-notify@oslab.co.jp",
     "intro": "Os‘Note(이하 ‘앱’)는 개인정보를 수집하지 않습니다. 제공자는 사용자의 노트, 음성, 사용 내역을 볼 수 없습니다.",
     "policy": [
       {
@@ -440,7 +440,7 @@ export const osnoteCopy: Record<OsNoteLocale, OsNoteCopy> = {
     "name": "Français",
     "privacyTitle": "Politique de confidentialité",
     "supportTitle": "Aide et contact",
-    "effective": "En vigueur : 2026-12-27. Fournisseur : Os' Lab Co., Ltd. (オーズラボ株式会社). Contact : oslab-notify@oslab.co.jp",
+    "effective": "En vigueur : 2026-12-27. Fournisseur : OZ LABO K.K. (オーズラボ株式会社). Contact : oslab-notify@oslab.co.jp",
     "intro": "Os‘Note (« l’app ») ne collecte aucune donnée personnelle. En tant que fournisseur, nous ne pouvons voir ni vos notes, ni votre voix, ni votre utilisation de l’app.",
     "policy": [
       {
@@ -523,7 +523,7 @@ export const osnoteCopy: Record<OsNoteLocale, OsNoteCopy> = {
     "name": "Deutsch",
     "privacyTitle": "Datenschutzerklärung",
     "supportTitle": "Hilfe und Kontakt",
-    "effective": "Gültig ab: 2026-12-27. Anbieter: Os' Lab Co., Ltd. (オーズラボ株式会社). Kontakt: oslab-notify@oslab.co.jp",
+    "effective": "Gültig ab: 2026-12-27. Anbieter: OZ LABO K.K. (オーズラボ株式会社). Kontakt: oslab-notify@oslab.co.jp",
     "intro": "Os‘Note („die App“) erhebt keine personenbezogenen Daten. Wir als Anbieter können weder deine Notizen noch deine Stimme noch deine Nutzung der App sehen.",
     "policy": [
       {
@@ -606,7 +606,7 @@ export const osnoteCopy: Record<OsNoteLocale, OsNoteCopy> = {
     "name": "Español",
     "privacyTitle": "Política de privacidad",
     "supportTitle": "Ayuda y contacto",
-    "effective": "En vigor desde: 2026-12-27. Proveedor: Os' Lab Co., Ltd. (オーズラボ株式会社). Contacto: oslab-notify@oslab.co.jp",
+    "effective": "En vigor desde: 2026-12-27. Proveedor: OZ LABO K.K. (オーズラボ株式会社). Contacto: oslab-notify@oslab.co.jp",
     "intro": "Os‘Note («la app») no recopila datos personales. Como proveedor, no podemos ver tus notas, tu voz ni cómo usas la app.",
     "policy": [
       {
