@@ -900,7 +900,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
             value: 'Twin Towers South 17F, 1-13-1 Umeda, Kita-ku, Osaka',
           },
           { label: 'Phone', value: '06-7777-3966 (Main)' },
-          { label: 'Email', value: 'contact@oslab.co.jp' },
+          { label: 'Email', value: 'oslab-notify@oslab.co.jp' },
         ],
         leadership: {
           label: 'Leadership & Advisors',
@@ -1660,7 +1660,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
             value: '大阪市北区梅田1－13－1 ツインタワーズ・サウス17階',
           },
           { label: '電話', value: '06-7777-3966（代）' },
-          { label: 'メール', value: 'contact@oslab.co.jp' },
+          { label: 'メール', value: 'oslab-notify@oslab.co.jp' },
         ],
         leadership: {
           label: '役員・顧問',
