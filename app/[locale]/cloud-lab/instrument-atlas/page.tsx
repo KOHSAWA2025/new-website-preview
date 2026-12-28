@@ -1,3 +1,4 @@
+import { Phrases } from '@/components/Phrases'
 import fs from 'node:fs'
 import path from 'node:path'
 import { AtlasDemo, type AtlasCopy } from '@/components/AtlasDemo'
@@ -14,7 +15,7 @@ export default async function Page({ params }: PageProps) {
   return (
     <>
       <section className="dark" style={{ paddingBlock: 'clamp(48px,5vw,76px) clamp(56px,6vw,96px)' }}><div className="wrap">
-        <header className="top"><h1>{c.hero.title}</h1><p style={{ fontSize: '1.25rem' }}>{c.hero.lead}</p></header>
+        <header className="top"><h1>{c.hero.title}</h1><p style={{ fontSize: '1.25rem' }}><Phrases text={c.hero.lead} /></p></header>
         <AtlasDemo copy={{ ui: c.ui, workflows: c.workflows }} flows={flows} />
         <p className="note">{c.credit} <a href="/atlas/LICENSE.txt">{c.creditLink}</a></p>
       </div></section>

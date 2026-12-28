@@ -1,3 +1,4 @@
+import { Phrases } from '@/components/Phrases'
 import Link from 'next/link'
 import type { ReactNode } from 'react'
 import { Aperture, type ApertureKind } from './Aperture'
@@ -12,12 +13,12 @@ export function PageHero({ title, lead, text, art, artLabel, media, children }: 
     <section className="hero dark">
       <div className="wrap">
         <div className="hero-text">
-          <h1>{title}</h1>
-          <p className="lead">{lead}</p>
-          {text ? <p className="more">{text}</p> : null}
+          <h1><Phrases text={title} /></h1>
+          <p className="lead"><Phrases text={lead} /></p>
+          {text ? <p className="more"><Phrases text={text} /></p> : null}
           {children ? <div className="btns">{children}</div> : null}
         </div>
-        {media ?? (art ? <div className="hero-art"><Aperture kind={art} label={artLabel ?? ''} /></div> : null)}
+        {media ?? (art ? <div className="hero-art" data-art={art}><Aperture kind={art} label={artLabel ?? ''} /></div> : null)}
       </div>
     </section>
   )
@@ -30,7 +31,7 @@ export function Split({ title, text, tone = 'white', id, aside, children }: { ti
   return (
     <section className={`sec${toneClass[tone]}`} id={id}>
       <div className="wrap split">
-        <header><h2>{title}</h2>{text ? <p>{text}</p> : null}{aside}</header>
+        <header><h2><Phrases text={title} /></h2>{text ? <p>{text}</p> : null}{aside}</header>
         <div>{children}</div>
       </div>
     </section>
@@ -41,7 +42,7 @@ export function Split({ title, text, tone = 'white', id, aside, children }: { ti
 export function Full({ title, text, tone = 'white', id, children }: { title: string; text?: string; tone?: Tone; id?: string; children: ReactNode }) {
   return (
     <section className={`sec${toneClass[tone]}`} id={id}>
-      <div className="wrap"><header className="top"><h2>{title}</h2>{text ? <p>{text}</p> : null}</header>{children}</div>
+      <div className="wrap"><header className="top"><h2><Phrases text={title} /></h2>{text ? <p>{text}</p> : null}</header>{children}</div>
     </section>
   )
 }
@@ -59,7 +60,7 @@ export const Seq = ({ items }: { items: (Item | string)[] }) => (
 export function Closing({ cta, href }: { cta: Cta; href: string }) {
   return (
     <section className="cta dark">
-      <div className="wrap"><div><h2>{cta.title}</h2><p>{cta.text}</p></div><Btn href={href}>{cta.link}</Btn></div>
+      <div className="wrap"><div><h2><Phrases text={cta.title} /></h2><p>{cta.text}</p></div><Btn href={href}>{cta.link}</Btn></div>
     </section>
   )
 }

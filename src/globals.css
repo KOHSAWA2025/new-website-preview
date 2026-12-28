@@ -35,6 +35,12 @@ h3 { font-size: 1.125rem; line-height: 1.4; }
 [lang='ja'] h1 { font-size: clamp(2rem, 4.2vw, 3.625rem); line-height: 1.28; letter-spacing: 0; }
 [lang='ja'] h2 { font-size: clamp(1.5rem, 2.5vw, 2.125rem); line-height: 1.45; letter-spacing: 0; }
 [lang='ja'] h3 { font-size: 1.0625rem; line-height: 1.6; }
+@media (max-width: 640px) {
+  h1 { font-size: clamp(2.25rem, 11.4vw, 3.25rem); line-height: 1.04; }
+  h2 { font-size: clamp(1.75rem, 8.4vw, 2.375rem); line-height: 1.12; }
+  [lang='ja'] h1 { font-size: clamp(1.625rem, 8.6vw, 2.5rem); }
+  [lang='ja'] h2 { font-size: clamp(1.3rem, 6.6vw, 2rem); line-height: 1.42; }
+}
 p { text-wrap: pretty; }
 a { color: var(--link); text-underline-offset: .22em; text-decoration-thickness: 1px; }
 img, canvas, svg { display: block; max-width: 100%; }
@@ -451,3 +457,67 @@ figcaption { color: var(--sub); font-size: .875rem; line-height: 1.6; margin-top
 @media print { .site-head, .site-foot, .cta { display: none; } }
 @media (max-width: 480px) { [lang='ja'] .apply-intro h1 { font-size: clamp(1.25rem, 6vw, 1.5rem); } }
 .fees.contact dt { white-space: nowrap; }
+
+/* Phones only. Everything below stays inside this query, so larger screens never change. */
+@media (max-width: 640px) {
+  :root { --edge: clamp(20px, 4vw, 48px); --sec: 84px; }
+
+  /* menu */
+  body:has(.nav.open) { overflow: hidden; }
+  .nav.open { overscroll-behavior: contain; padding-top: 12px; }
+  .nav.open > a, .nav.open > button { min-height: 68px; font-size: 1.5rem; font-weight: 500; letter-spacing: -.01em; }
+  .nav.open > .lang { font-size: 1.0625rem; color: var(--green); letter-spacing: 0; }
+  .nav.open .mega a { padding-block: 12px; }
+
+  /* home: ZOOOO at full size, continued by swiping */
+  .home-hero .intro { padding-block: 44px 40px; gap: 24px; }
+  .home-hero h1 { font-size: calc((100vw - var(--edge) * 2) * .204); line-height: .94; white-space: nowrap; }
+  .band { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 64vw; gap: 0; margin-inline: calc(var(--edge) * -1); padding: 2px var(--edge) 56px; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding-inline: var(--edge); scrollbar-width: none; }
+  .band::-webkit-scrollbar, .tiers::-webkit-scrollbar, .shots::-webkit-scrollbar { display: none; }
+  .band > a { scroll-snap-align: start; }
+  .band .z { display: block; width: 47.36vw; }
+  .band { grid-template-columns: 47.36vw; }
+  .band .cap { padding: 20px 20px 0 8px; }
+  .band .cap strong { font-size: 1.1875rem; }
+
+  /* page heroes: the instrument fills the screen */
+  .hero .wrap { display: flex; flex-direction: column; align-items: stretch; gap: 0; min-height: 100lvh; }
+  .hero-text { padding-block: 48px 40px; }
+  .hero .lead { font-size: 1.1875rem; margin-top: 22px; }
+  [lang='ja'] .hero .lead { font-size: 1.0625rem; }
+  .hero-art { width: 118vw; margin: auto 0 -16vw 2vw; }
+  .hero-art[data-art='engine'] { width: 100%; margin: auto 0 36px; }
+  .hero-phone { align-self: center; width: min(320px, 80%); margin-top: auto; }
+  .ph { display: inline-block; }
+  .btns { gap: 12px; margin-top: 30px; }
+  .btns .btn { flex: 1 1 auto; }
+  .cta .btn { width: 100%; }
+
+  /* pictures and interactive demonstration run edge to edge */
+  .media { gap: 44px; }
+  .media img { width: calc(100% + var(--edge) * 2); max-width: none; margin-inline: calc(var(--edge) * -1); aspect-ratio: 1; object-fit: cover; object-position: 65% 50%; border-radius: 0; }
+  .atlas { margin-inline: calc(var(--edge) * -1); border-inline: 0; border-radius: 0; }
+  .atlas-ctl { display: grid; grid-template-columns: 1fr 1fr; }
+  .atlas-ctl .pc { text-align: right; min-width: 0; }
+  .loop > div > svg { width: calc(100% + var(--edge) * 2); max-width: none; margin-inline: calc(var(--edge) * -1); margin-block: -24px; }
+  .shots { grid-auto-columns: 66vw; gap: 16px; margin-inline: calc(var(--edge) * -1); padding-inline: var(--edge); scroll-padding-inline: var(--edge); scroll-snap-type: x mandatory; scrollbar-width: none; }
+
+  /* denser lists, so the pages keep their rhythm */
+  .tags { grid-template-columns: 1fr 1fr; column-gap: 16px; }
+  .tags li { font-size: .9375rem; }
+  .policy .tags { grid-template-columns: 1fr; }
+  .cols { gap: 34px; }
+
+  /* membership: the four tiers side by side, as on a large screen */
+  .tiers { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 80vw; border-top: 0; margin-inline: calc(var(--edge) * -1); padding-inline: var(--edge); overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--edge); scrollbar-width: none; }
+  .tier.tier { scroll-snap-align: start; border-top: 1px solid var(--graphite); border-bottom: 0; border-right: 1px solid var(--line); padding: 26px 20px 8px; }
+  .tier.tier:first-child { padding-left: 0; }
+  .tier.tier:last-child { border-right: 0; padding-right: 0; }
+  .tier h3 { font-size: 1.5rem; }
+  .tier .line { min-height: 4.8em; }
+  .tier .fee { font-size: 1.75rem; }
+
+  /* footer */
+  .foot-top { grid-template-columns: 1fr 1fr; gap: 40px 20px; padding-block: 64px 48px; }
+  .foot-top > :last-child { grid-column: 1 / -1; }
+}
