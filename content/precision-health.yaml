@@ -1,18 +1,40 @@
 meta:
   title: Precision Health & Longevity || プレシジョンヘルス・ロンジェビティ
-  description: A selective, long-term service that brings a member's biological data together in a personal model. By application and review. || 会員の生体データを個人モデルに統合し、長期的に見守る審査制のサービスです。
+  description: Building an individual's genomic profile and a continuously evolving Personal Biological Twin with ZOOOO Engine. By application and review. || ZOOOO Engineにより、個人のゲノム・プロファイルと、更新を重ねる生体デジタルツインを構築します。審査制のサービスです。
 hero:
   title: Precision Health & Longevity || プレシジョンヘルス・ロンジェビティ
-  lead: Personal biological intelligence and longevity management, for a selected membership. || 審査を経た会員のための、個人の生体インテリジェンスと長期的な健康管理。
+  lead: Building an individual's genomic profile as the foundation for understanding and modeling their biological future. || 個人のゲノム・プロファイルを起点に、未来の身体を理解する。
+  text: We integrate the biological characteristics that make each person distinct, and build a Personal Biological Twin for that one individual. || 一人ひとりの生物学的特性を統合し、個人のための生体デジタルツインを構築する。
   primary: Membership || メンバーシップ
   secondary: How it works || ご利用の流れ
+start:
+  title: From a single drop of blood, begin mapping your unique biological future. || 一滴の血液から、あなただけの生物学的未来を描く。
+  heading: ZOOOO Engine × Advanced Biological Analysis || ZOOOO Engine × 先端生体解析
+  text:
+    - A small biological sample can be the starting point. Advanced laboratory analysis turns samples into data, and ZOOOO Engine integrates genomic data with other biological measurements to develop an individual's genomic profile and Personal Biological Twin. || 少量の検体が、解析の出発点となります。先端的なラボ解析で得たゲノムデータとその他の生体測定値をZOOOO Engineが統合し、個人のゲノム・プロファイルと生体デジタルツイン（Personal Biological Twin）を構築します。
+    - The first sample does not answer every question. Genomic, epigenetic, metabolomic, proteomic and microbiome analyses each rely on their own methods and instruments, and may require further samples such as additional blood, urine, saliva or stool. The analyses to perform are planned for each individual. || 最初の検体だけで、すべてが分かるわけではありません。ゲノム、エピジェネティクス、メタボローム、プロテオーム、腸内細菌叢の解析には、それぞれに適した手法と機器が必要です。追加の血液、尿、唾液、便などの検体が必要となる場合もあり、実施する解析は一人ひとりに合わせて計画します。
+    - As new data is added, the twin evolves with the person. It supports long-term analysis of individual characteristics and change, and provides a basis for personalized research, insights and potential food-grade product development. || 新しいデータが加わるたびに、生体デジタルツインは更新されます。個人の生物学的特性とその変化を長期的に解析し、個別の研究や知見、さらには食品グレード製品の開発を検討するための基盤となります。
+  note: The scope of testing and analysis depends on the membership tier. Whole genome sequencing is included from Private Advanced upward. || 検査と解析の範囲は、会員種別によって異なります。全ゲノムシーケンスは、Private Advanced以上の種別に含まれます。
+applications:
+  title: Three areas of application || 三つの応用領域
+  text: Each area asks a different question of an individual's biological profile. || 個人の生体プロファイルに、それぞれ異なる問いを立てます。
+  items:
+    - { title: "Familial Genetic Risk Intelligence || 家族性遺伝リスク・インテリジェンス", text: "Analysis of genetic characteristics and inherited factors that may be relevant to hereditary conditions, and of potential risks that may be shared within a family. || 遺伝性疾患に関連する可能性のある遺伝的特性や遺伝要因と、家族内で共有されている可能性のあるリスクを解析します。" }
+    - { title: "Pharmacogenomic and Drug Response Intelligence || 薬理ゲノム・薬剤応答インテリジェンス", text: "Analysis of genetic factors associated with individual differences in drug metabolism, drug response and potential adverse reactions. As a separate line of research, we computationally explore how existing drugs may relate to an individual's biological characteristics or to disease mechanisms, including possible opportunities for drug-repurposing research. || 薬物代謝、薬剤応答、副作用の可能性の個人差に関連する遺伝要因を解析します。これとは別の研究として、既存薬と個人の生物学的特性や疾患に関わる機構との関係を計算によって探索し、ドラッグ・リパーパシング（既存薬再開発）研究の可能性も検討します。" }
+    - { title: "Personalized Food-Grade Product Development || 個別化食品グレード製品の開発", text: "Based on an individual's biological profile and personal objectives, we explore the research, design, development and potential provision of personalized food-grade products. Development must be supported by appropriate scientific evidence, safety assessment and compliance with applicable regulations. || 個人の生体プロファイルと目的をもとに、個別化した食品グレード製品の研究、設計、開発、そして提供の可能性を検討します。開発は、適切な科学的根拠と安全性評価、適用される法規制への適合を前提とします。" }
+  noteTitle: How to read these results || 解析結果の位置づけ
+  notes:
+    - Genetic analysis indicates possibilities, not certainties. It cannot predict every disease or determine whether a particular drug will work. Findings about existing drugs are research hypotheses, not proven treatments or prescribing recommendations. Food-grade products are not medicines and are not intended to diagnose, treat or prevent disease. || 遺伝子解析が示すのは可能性であり、確定した結果ではありません。すべての疾患を予測することも、特定の薬が効くかどうかを決めることもできません。既存薬に関する計算結果は研究上の仮説であり、証明された治療法でも、処方の推奨でもありません。食品グレード製品は医薬品ではなく、疾病の診断、治療、予防を目的とするものではありません。
+    - Diagnosis, genetic counseling and decisions about medication belong to qualified medical institutions and professionals. Please do not start, stop or change any medication on the basis of these analyses alone. The services actually provided are defined by the membership tier and agreement. || 診断、遺伝カウンセリング、薬に関する判断は、資格を有する医療機関と医療従事者が行います。解析結果だけをもとに、薬の使用を開始、中止、変更しないでください。実際に提供するサービスの範囲は、会員種別と会員契約書に定めます。
 overview:
   title: One person, studied over time || 一人の身体を、時間をかけて理解する
   text:
-    - An annual examination shows a moment. ZOOOO Engine brings many kinds of measurement together and follows how they change, so that members can better understand their biological state. || 年に一度の健康診断が示すのは、ある一時点の姿です。ZOOOO Engineは多様な測定値を統合し、その変化を追うことで、会員がご自身の生体の状態をより深く理解できるよう支援します。
+    - A genomic profile is the foundation, and an annual examination shows a moment. ZOOOO Engine brings many kinds of measurement together and follows how they change, so that members can better understand their biological state through a continuously evolving Personal Biological Twin. || ゲノム・プロファイルは理解の土台であり、年に一度の健康診断が示すのは、ある一時点の姿です。ZOOOO Engineは多様な測定値を統合し、その変化を追います。更新を重ねる生体デジタルツインを通じて、会員がご自身の生体の状態をより深く理解できるよう支援します。
     - The service helps members notice potential health-related signals and track long-term change. It can be coordinated with qualified medical institutions and healthcare professionals. || 健康に関わる可能性のあるシグナルに気づき、長期的な変化を追えるよう支援します。必要に応じて、資格を有する医療機関や医療従事者と連携できます。
   dataTitle: Data that ZOOOO Engine integrates || ZOOOO Engineが統合するデータ
   data: ["Medical Examination Data || 健康診断データ", "Blood and Urine Test Results || 血液・尿検査の結果", "Biological Markers || バイオマーカー", "Genomic Data || ゲノムデータ", "Epigenetic Data || エピジェネティックデータ", "Metabolomic Data || メタボロームデータ", "Proteomic Data || プロテオームデータ", "Gut Microbiome Data || 腸内細菌叢データ", "Longitudinal Health Information || 縦断的な健康情報"]
+  familyTitle: "A future extension: family-level analysis || 将来の展開：家族単位の解析"
+  family: In the future, this individual-focused system may extend to analysis at the family level. Each person would keep a separate biological profile and data identity. Family members' data is never combined automatically, and any family-level analysis would require the appropriate authorization and consent of each person concerned. || 個人を対象とするこのシステムを、将来は家族単位の解析へ広げることを構想しています。その場合も、生体プロファイルとデータは一人ひとり個別に保持します。ご家族のデータが自動的に統合されることはなく、家族単位の解析は、対象となるそれぞれの方の適切な許可と同意を前提とします。
 philosophy:
   title: A selective membership || 審査制のメンバーシップ
   text: This is an individual service that depends on people, laboratories and time. We accept members only when we believe the service suits them and we have the capacity to serve them well. Submitting an application does not guarantee acceptance. || 人、検査機関、時間を要する、一人ひとりのためのサービスです。サービスが適しており、十分な体制でお迎えできると判断した場合にのみ、ご入会いただきます。お申し込みは、ご入会をお約束するものではありません。
@@ -20,7 +42,7 @@ philosophy:
   rights: ["Approve or reject it || 承認または不承認", "Request additional information || 追加情報の依頼", "Recommend a different membership tier || 別の会員種別のご提案", "Offer a lower tier than requested || ご希望より下位の種別のご案内", "Defer it temporarily || 一時的な保留", "Decline it because of suitability or capacity || 適合性または受け入れ体制による辞退"]
 sop:
   title: Ten stages of membership || メンバーシップの10段階
-  text: From the first application to continuous management. || 最初のお申し込みから、継続的な管理まで。
+  text: From the first application to a continuously evolving Personal Biological Twin. || 最初のお申し込みから、更新を重ねる生体デジタルツインまで。
   phases:
     - title: Join || 入会
       stages:
@@ -63,7 +85,7 @@ sop:
           groups:
             - { title: "ZOOOO Engine performs || ZOOOO Engineが行うこと", items: ["Laboratory Result Import || 検査結果の取り込み", "Historical Health Data Integration || 過去の健康データの統合", "Data Format Standardization || データ形式の標準化", "Data Quality Assessment || データ品質の評価", "Personal Multi-Omics Data Structuring || 個人マルチオミクスデータの構造化", "Cross-Dimensional Data Association || 異なる次元のデータの関連付け", "Unified Personal Biological Data Representation || 個人の生体データの統一表現"] }
         - title: Personal Model Initialization || 個人モデルの初期化
-          summary: Your own baseline becomes the reference. || ご自身のベースラインが、比較の基準になります。
+          summary: Your own baseline becomes the reference for your Personal Biological Twin. || ご自身のベースラインが、生体デジタルツインの基準になります。
           groups:
             - { title: "The system || システムが行うこと", items: ["Initializes the personal biological model || 個人の生体モデルの初期化", "Establishes the individual baseline || 個人のベースラインの確立", "Models relationships between core indicators || 主要指標間の関係のモデル化", "Analyzes change across time points || 時点間の変化の分析", "Identifies abnormal trends and potential risk signals || 通常と異なる傾向や、リスクの可能性を示すシグナルの抽出", "Establishes a longitudinal tracking framework || 縦断的な追跡の枠組みの確立", "Generates an initial personal biological state model || 初期の個人生体状態モデルの生成"] }
     - title: Continue || 継続
@@ -73,7 +95,7 @@ sop:
           groups:
             - { title: "Deliverables may include || 提供内容の例", items: ["Personal Biological Baseline Report || 個人ベースラインレポート", "Multi-Omics Integration Report || マルチオミクス統合レポート", "Health Trend Analysis || 健康傾向の分析", "Potential Risk Signals || リスクの可能性を示すシグナル", "Personalized Health Optimization Recommendations || 個別の健康維持に関するご提案", "Quality-Reviewed Personal Biological Management Profile || 品質確認済みの個人生体管理プロファイル"] }
         - title: Continuous Longevity Management || 継続的なロンジェビティ管理
-          summary: The model is updated as you change. || 身体の変化に合わせて、モデルを更新し続けます。
+          summary: Your Personal Biological Twin is updated as you change. || 身体の変化に合わせて、生体デジタルツインを更新し続けます。
           groups:
             - { title: "Throughout the membership || 会員期間を通じて", items: ["New testing data is continuously integrated || 新しい検査データの継続的な統合", "Personal models are periodically updated || 個人モデルの定期的な更新", "Core biomarkers are tracked || 主要バイオマーカーの追跡", "Longitudinal changes are monitored || 縦断的な変化の確認", "Recommendations are updated || ご提案内容の更新", "Quarterly or monthly reports by tier || 会員種別に応じた四半期または月次のレポート", "Additional testing where appropriate || 必要に応じた追加検査", "Regular health assessment meetings || 定期的な健康評価面談", "Long-term plans adjusted to actual requirements || 実際の必要に応じた長期計画の調整"] }
 timeline:
